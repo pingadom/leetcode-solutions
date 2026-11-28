@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-11-28T20:56:26.007Z",
+  "updatedAt": "2026-11-28T20:56:51.835Z",
   "problems": [
     {
       "frontendId": "1",
@@ -223,7 +223,7 @@
           "filename": "0076-minimum-window-substring.py",
           "path": "0076-minimum-window-substring/0076-minimum-window-substring.py",
           "sha": "5388864f2f7207f16ef3e680472ec2bcfb02f889",
-          "lastSyncedAt": "2026-11-18T16:16:29.714Z"
+          "lastSyncedAt": "2026-11-28T20:56:51.835Z"
         }
       ]
     },
