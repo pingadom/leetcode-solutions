@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 148 | 37 | 89 | 22 |
+| 149 | 37 | 90 | 22 |
 
 ## Activity
 
@@ -28,7 +28,7 @@ Contains topicwise list of solved problems.
 | 2026-11-25 | 6 |
 | 2026-11-26 | 13 |
 | 2026-11-27 | 3 |
-| 2026-11-28 | 13 |
+| 2026-11-28 | 14 |
 
 ## Top Tags
 
@@ -37,10 +37,10 @@ Contains topicwise list of solved problems.
 | Array | 79 | 53% |
 | Hash Table | 38 | 26% |
 | String | 38 | 26% |
+| Design | 21 | 14% |
 | Math | 21 | 14% |
-| Design | 20 | 14% |
+| Heap (Priority Queue) | 18 | 12% |
 | Sorting | 18 | 12% |
-| Heap (Priority Queue) | 17 | 11% |
 | Two Pointers | 17 | 11% |
 | Dynamic Programming | 16 | 11% |
 | Sliding Window | 16 | 11% |
@@ -65,7 +65,7 @@ Contains topicwise list of solved problems.
 | [Dancing Links](Topics/dancing-links/) | 1 |
 | [Data Stream](Topics/data-stream/) | 7 |
 | [Depth-First Search](Topics/depth-first-search/) | 9 |
-| [Design](Topics/design/) | 20 |
+| [Design](Topics/design/) | 21 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 4 |
 | [Doubly-Linked List](Topics/doubly-linked-list/) | 3 |
 | [DP on Trees](Topics/dp-on-trees/) | 1 |
@@ -75,7 +75,7 @@ Contains topicwise list of solved problems.
 | [Greedy](Topics/greedy/) | 7 |
 | [Hash Function](Topics/hash-function/) | 1 |
 | [Hash Table](Topics/hash-table/) | 38 |
-| [Heap (Priority Queue)](Topics/heap-priority-queue/) | 17 |
+| [Heap (Priority Queue)](Topics/heap-priority-queue/) | 18 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 1 |
 | [Linked List](Topics/linked-list/) | 14 |
 | [Manacher](Topics/manacher/) | 1 |
