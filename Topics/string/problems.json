@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-11-28T20:50:52.112Z",
+  "updatedAt": "2026-11-28T20:51:01.771Z",
   "problems": [
     {
       "frontendId": "3",
@@ -484,6 +484,26 @@
           "path": "0424-longest-repeating-character-replacement/0424-longest-repeating-character-replacement.py",
           "sha": "00e1199720880a9b7b92801954dd6c5c30f7f1b9",
           "lastSyncedAt": "2026-11-26T15:37:06.652Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "468",
+      "title": "Validate IP Address",
+      "slug": "validate-ip-address",
+      "problemName": "0468-validate-ip-address",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/validate-ip-address/",
+      "folderPath": "0468-validate-ip-address/",
+      "readmePath": "0468-validate-ip-address/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0468-validate-ip-address.py",
+          "path": "0468-validate-ip-address/0468-validate-ip-address.py",
+          "sha": "83ff2e3ed505bfaddc1eb523b5105ade37705520",
+          "lastSyncedAt": "2026-11-28T20:51:01.771Z"
         }
       ]
     },
