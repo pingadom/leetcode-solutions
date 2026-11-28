@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "hash-function",
+    "name": "Hash Function",
+    "tagId": "61065"
+  },
+  "updatedAt": "2026-11-28T20:50:52.112Z",
+  "problems": [
+    {
+      "frontendId": "535",
+      "title": "Encode and Decode TinyURL",
+      "slug": "encode-and-decode-tinyurl",
+      "problemName": "0535-encode-and-decode-tinyurl",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/encode-and-decode-tinyurl/",
+      "folderPath": "0535-encode-and-decode-tinyurl/",
+      "readmePath": "0535-encode-and-decode-tinyurl/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0535-encode-and-decode-tinyurl.py",
+          "path": "0535-encode-and-decode-tinyurl/0535-encode-and-decode-tinyurl.py",
+          "sha": "127ae34386d78221f0043a55c44ce331661c64a8",
+          "lastSyncedAt": "2026-11-28T20:50:52.112Z"
+        }
+      ]
+    }
+  ]
+}
