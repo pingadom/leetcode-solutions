@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 142 | 37 | 83 | 22 |
+| 143 | 37 | 84 | 22 |
 
 ## Activity
 
@@ -28,7 +28,7 @@ Contains topicwise list of solved problems.
 | 2026-11-25 | 6 |
 | 2026-11-26 | 13 |
 | 2026-11-27 | 3 |
-| 2026-11-28 | 7 |
+| 2026-11-28 | 8 |
 
 ## Top Tags
 
@@ -36,14 +36,14 @@ Contains topicwise list of solved problems.
 | --- | ---: | ---: |
 | Array | 77 | 54% |
 | String | 37 | 26% |
-| Hash Table | 35 | 25% |
+| Hash Table | 35 | 24% |
 | Math | 20 | 14% |
 | Sorting | 18 | 13% |
 | Design | 17 | 12% |
 | Two Pointers | 17 | 12% |
 | Dynamic Programming | 16 | 11% |
 | Sliding Window | 16 | 11% |
-| Heap (Priority Queue) | 15 | 11% |
+| Heap (Priority Queue) | 15 | 10% |
 
 ## Topics
 
@@ -60,7 +60,7 @@ Contains topicwise list of solved problems.
 | [Bracket Sequences](Topics/bracket-sequences/) | 3 |
 | [Breadth-First Search](Topics/breadth-first-search/) | 5 |
 | [Bucket Sort](Topics/bucket-sort/) | 2 |
-| [Concurrency](Topics/concurrency/) | 1 |
+| [Concurrency](Topics/concurrency/) | 2 |
 | [Counting](Topics/counting/) | 4 |
 | [Dancing Links](Topics/dancing-links/) | 1 |
 | [Data Stream](Topics/data-stream/) | 7 |
