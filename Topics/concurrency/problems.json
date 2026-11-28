@@ -2,8 +2,30 @@
   "version": 1,
   "topic": {
     "slug": "concurrency",
-    "name": "Concurrency"
+    "name": "Concurrency",
+    "tagId": "61045"
   },
-  "updatedAt": "2026-11-28T20:50:39.187Z",
-  "problems": []
+  "updatedAt": "2026-11-28T21:07:20.551Z",
+  "problems": [
+    {
+      "frontendId": "1114",
+      "title": "Print in Order",
+      "slug": "print-in-order",
+      "problemName": "1114-print-in-order",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/print-in-order/",
+      "folderPath": "1114-print-in-order/",
+      "readmePath": "1114-print-in-order/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "1114-print-in-order.py",
+          "path": "1114-print-in-order/1114-print-in-order.py",
+          "sha": "e36ec4ee21f409c1c932ad0560cad99d5a2b8b21",
+          "lastSyncedAt": "2026-11-28T21:07:20.551Z"
+        }
+      ]
+    }
+  ]
 }
