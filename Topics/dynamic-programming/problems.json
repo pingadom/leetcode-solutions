@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-11-28T20:58:01.289Z",
+  "updatedAt": "2026-11-28T20:58:46.947Z",
   "problems": [
     {
       "frontendId": "5",
@@ -83,7 +83,7 @@
           "filename": "0032-longest-valid-parentheses.py",
           "path": "0032-longest-valid-parentheses/0032-longest-valid-parentheses.py",
           "sha": "42085612cd19e320e1ad71e8031e66be7cfc45aa",
-          "lastSyncedAt": "2026-11-15T23:28:03.943Z"
+          "lastSyncedAt": "2026-11-28T20:58:46.947Z"
         }
       ]
     },
