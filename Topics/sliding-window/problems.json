@@ -5,7 +5,7 @@
     "name": "Sliding Window",
     "tagId": "55821"
   },
-  "updatedAt": "2026-11-28T20:57:56.698Z",
+  "updatedAt": "2026-11-28T20:59:02.640Z",
   "problems": [
     {
       "frontendId": "3",
@@ -43,7 +43,7 @@
           "filename": "0030-substring-with-concatenation-of-all-words.py",
           "path": "0030-substring-with-concatenation-of-all-words/0030-substring-with-concatenation-of-all-words.py",
           "sha": "efe7fca976e574213cebd6ddbfca23eb9a624134",
-          "lastSyncedAt": "2026-11-15T14:11:34.541Z"
+          "lastSyncedAt": "2026-11-28T20:59:02.640Z"
         }
       ]
     },
