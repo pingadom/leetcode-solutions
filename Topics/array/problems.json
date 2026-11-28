@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-11-28T20:52:14.972Z",
+  "updatedAt": "2026-11-28T20:52:20.314Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1084,6 +1084,26 @@
           "path": "0853-car-fleet/0853-car-fleet.py",
           "sha": "aa40ad7b7aacf3ef8eab13bb8e99a96e9b03702c",
           "lastSyncedAt": "2026-11-26T13:37:44.564Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "875",
+      "title": "Koko Eating Bananas",
+      "slug": "koko-eating-bananas",
+      "problemName": "0875-koko-eating-bananas",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/koko-eating-bananas/",
+      "folderPath": "0875-koko-eating-bananas/",
+      "readmePath": "0875-koko-eating-bananas/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0875-koko-eating-bananas.py",
+          "path": "0875-koko-eating-bananas/0875-koko-eating-bananas.py",
+          "sha": "908abdb62a892a5ea4b959bcf75c43f15a7aa44f",
+          "lastSyncedAt": "2026-11-28T20:52:20.314Z"
         }
       ]
     },
