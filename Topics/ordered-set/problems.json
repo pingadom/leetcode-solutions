@@ -5,8 +5,28 @@
     "name": "Ordered Set",
     "tagId": "61070"
   },
-  "updatedAt": "2026-11-26T23:45:31.950Z",
+  "updatedAt": "2026-11-28T20:51:21.240Z",
   "problems": [
+    {
+      "frontendId": "1348",
+      "title": "Tweet Counts Per Frequency",
+      "slug": "tweet-counts-per-frequency",
+      "problemName": "1348-tweet-counts-per-frequency",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/tweet-counts-per-frequency/",
+      "folderPath": "1348-tweet-counts-per-frequency/",
+      "readmePath": "1348-tweet-counts-per-frequency/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "1348-tweet-counts-per-frequency.py",
+          "path": "1348-tweet-counts-per-frequency/1348-tweet-counts-per-frequency.py",
+          "sha": "f9a5a838e10802c253bd4362f7e2967333019d46",
+          "lastSyncedAt": "2026-11-28T20:51:21.240Z"
+        }
+      ]
+    },
     {
       "frontendId": "1438",
       "title": "Longest Continuous Subarray With Absolute Diff Less Than or Equal to Limit",
