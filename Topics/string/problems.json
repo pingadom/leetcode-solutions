@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-11-26T18:49:15.547Z",
+  "updatedAt": "2026-11-28T20:50:52.112Z",
   "problems": [
     {
       "frontendId": "3",
@@ -484,6 +484,26 @@
           "path": "0424-longest-repeating-character-replacement/0424-longest-repeating-character-replacement.py",
           "sha": "00e1199720880a9b7b92801954dd6c5c30f7f1b9",
           "lastSyncedAt": "2026-11-26T15:37:06.652Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "535",
+      "title": "Encode and Decode TinyURL",
+      "slug": "encode-and-decode-tinyurl",
+      "problemName": "0535-encode-and-decode-tinyurl",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/encode-and-decode-tinyurl/",
+      "folderPath": "0535-encode-and-decode-tinyurl/",
+      "readmePath": "0535-encode-and-decode-tinyurl/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0535-encode-and-decode-tinyurl.py",
+          "path": "0535-encode-and-decode-tinyurl/0535-encode-and-decode-tinyurl.py",
+          "sha": "127ae34386d78221f0043a55c44ce331661c64a8",
+          "lastSyncedAt": "2026-11-28T20:50:52.112Z"
         }
       ]
     },
