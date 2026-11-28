@@ -5,7 +5,7 @@
     "name": "Design",
     "tagId": "25"
   },
-  "updatedAt": "2026-11-28T22:37:35.113Z",
+  "updatedAt": "2026-11-28T23:01:00.127Z",
   "problems": [
     {
       "frontendId": "146",
@@ -364,6 +364,26 @@
           "path": "2034-stock-price-fluctuation/2034-stock-price-fluctuation.py",
           "sha": "a898f1ab40b03177c7a128f213998295f05f9da7",
           "lastSyncedAt": "2026-11-28T20:51:56.234Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2349",
+      "title": "Design a Number Container System",
+      "slug": "design-a-number-container-system",
+      "problemName": "2349-design-a-number-container-system",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/design-a-number-container-system/",
+      "folderPath": "2349-design-a-number-container-system/",
+      "readmePath": "2349-design-a-number-container-system/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "2349-design-a-number-container-system.py",
+          "path": "2349-design-a-number-container-system/2349-design-a-number-container-system.py",
+          "sha": "52d29fca07040a4f130a698df5c91084b2cbaa3e",
+          "lastSyncedAt": "2026-11-28T23:01:00.127Z"
         }
       ]
     },
