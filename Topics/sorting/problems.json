@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-11-28T21:00:07.432Z",
+  "updatedAt": "2026-11-28T21:00:49.917Z",
   "problems": [
     {
       "frontendId": "15",
@@ -23,7 +23,7 @@
           "filename": "0015-3sum.py",
           "path": "0015-3sum/0015-3sum.py",
           "sha": "bad1f29d44c5b587686894ad4f4d4c29cb4eb623",
-          "lastSyncedAt": "2026-11-15T14:13:06.811Z"
+          "lastSyncedAt": "2026-11-28T21:00:49.917Z"
         }
       ]
     },
