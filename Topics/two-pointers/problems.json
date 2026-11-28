@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-11-28T20:55:34.353Z",
+  "updatedAt": "2026-11-28T20:55:40.404Z",
   "problems": [
     {
       "frontendId": "5",
@@ -224,6 +224,26 @@
           "path": "0042-trapping-rain-water/0042-trapping-rain-water.py",
           "sha": "13770fff570918c974774a78872e744b49f515e3",
           "lastSyncedAt": "2026-11-28T20:52:49.031Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "141",
+      "title": "Linked List Cycle",
+      "slug": "linked-list-cycle",
+      "problemName": "0141-linked-list-cycle",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/linked-list-cycle/",
+      "folderPath": "0141-linked-list-cycle/",
+      "readmePath": "0141-linked-list-cycle/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0141-linked-list-cycle.py",
+          "path": "0141-linked-list-cycle/0141-linked-list-cycle.py",
+          "sha": "e7ddf7cc58fb70ee1ac946a01f46259245e1193d",
+          "lastSyncedAt": "2026-11-28T20:55:40.404Z"
         }
       ]
     },
