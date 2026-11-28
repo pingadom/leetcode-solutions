@@ -5,7 +5,7 @@
     "name": "Design",
     "tagId": "25"
   },
-  "updatedAt": "2026-11-28T23:03:34.208Z",
+  "updatedAt": "2026-11-28T23:38:05.843Z",
   "problems": [
     {
       "frontendId": "146",
@@ -344,6 +344,26 @@
           "path": "1797-design-authentication-manager/1797-design-authentication-manager.py",
           "sha": "1e5ddfb3dab4122bcb40eba2521983413e6b7489",
           "lastSyncedAt": "2026-11-28T20:51:50.524Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1845",
+      "title": "Seat Reservation Manager",
+      "slug": "seat-reservation-manager",
+      "problemName": "1845-seat-reservation-manager",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/seat-reservation-manager/",
+      "folderPath": "1845-seat-reservation-manager/",
+      "readmePath": "1845-seat-reservation-manager/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "1845-seat-reservation-manager.py",
+          "path": "1845-seat-reservation-manager/1845-seat-reservation-manager.py",
+          "sha": "0d8875430807b650df783a004068bc01564411df",
+          "lastSyncedAt": "2026-11-28T23:38:05.843Z"
         }
       ]
     },
