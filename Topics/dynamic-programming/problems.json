@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-11-28T20:52:49.031Z",
+  "updatedAt": "2026-11-28T20:54:01.877Z",
   "problems": [
     {
       "frontendId": "5",
@@ -303,7 +303,7 @@
           "filename": "3041-maximize-consecutive-elements-in-an-array-after-modification.py",
           "path": "3041-maximize-consecutive-elements-in-an-array-after-modification/3041-maximize-consecutive-elements-in-an-array-after-modification.py",
           "sha": "1746c55ec5806335b28d7a019a0cea27681f1571",
-          "lastSyncedAt": "2026-11-20T12:57:20.587Z"
+          "lastSyncedAt": "2026-11-28T20:54:01.877Z"
         }
       ]
     },
