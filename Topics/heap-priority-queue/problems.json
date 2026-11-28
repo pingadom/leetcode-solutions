@@ -5,7 +5,7 @@
     "name": "Heap (Priority Queue)",
     "tagId": "61050"
   },
-  "updatedAt": "2026-11-28T23:38:05.843Z",
+  "updatedAt": "2026-11-28T23:39:07.037Z",
   "problems": [
     {
       "frontendId": "23",
@@ -283,7 +283,7 @@
           "filename": "1845-seat-reservation-manager.py",
           "path": "1845-seat-reservation-manager/1845-seat-reservation-manager.py",
           "sha": "0d8875430807b650df783a004068bc01564411df",
-          "lastSyncedAt": "2026-11-28T23:38:05.843Z"
+          "lastSyncedAt": "2026-11-28T23:39:07.037Z"
         }
       ]
     },
