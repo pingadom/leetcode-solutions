@@ -5,7 +5,7 @@
     "name": "Stack",
     "tagId": "15"
   },
-  "updatedAt": "2026-11-26T14:53:31.027Z",
+  "updatedAt": "2026-11-28T20:51:05.212Z",
   "problems": [
     {
       "frontendId": "20",
@@ -244,6 +244,26 @@
           "path": "0907-sum-of-subarray-minimums/0907-sum-of-subarray-minimums.py",
           "sha": "0d1d72e3786091e3661a9c7f515b1b09ac20f8f5",
           "lastSyncedAt": "2026-11-15T14:13:31.827Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1472",
+      "title": "Design Browser History",
+      "slug": "design-browser-history",
+      "problemName": "1472-design-browser-history",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/design-browser-history/",
+      "folderPath": "1472-design-browser-history/",
+      "readmePath": "1472-design-browser-history/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "1472-design-browser-history.py",
+          "path": "1472-design-browser-history/1472-design-browser-history.py",
+          "sha": "9054f037adddec2a67c5ff508e78b220afde401c",
+          "lastSyncedAt": "2026-11-28T20:51:05.212Z"
         }
       ]
     },
