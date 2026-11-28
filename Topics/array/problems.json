@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-11-27T15:39:17.972Z",
+  "updatedAt": "2026-11-28T20:51:05.212Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1184,6 +1184,26 @@
           "path": "1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit/1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit.py",
           "sha": "b7316ddbaab07c7d91a5f59cbd67e78234429912",
           "lastSyncedAt": "2026-11-18T17:13:15.757Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1472",
+      "title": "Design Browser History",
+      "slug": "design-browser-history",
+      "problemName": "1472-design-browser-history",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/design-browser-history/",
+      "folderPath": "1472-design-browser-history/",
+      "readmePath": "1472-design-browser-history/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "1472-design-browser-history.py",
+          "path": "1472-design-browser-history/1472-design-browser-history.py",
+          "sha": "9054f037adddec2a67c5ff508e78b220afde401c",
+          "lastSyncedAt": "2026-11-28T20:51:05.212Z"
         }
       ]
     },
