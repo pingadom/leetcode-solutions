@@ -5,7 +5,7 @@
     "name": "Breadth-First Search",
     "tagId": "22"
   },
-  "updatedAt": "2026-11-28T20:55:07.181Z",
+  "updatedAt": "2026-11-28T20:55:15.250Z",
   "problems": [
     {
       "frontendId": "102",
@@ -43,7 +43,7 @@
           "filename": "0104-maximum-depth-of-binary-tree.py",
           "path": "0104-maximum-depth-of-binary-tree/0104-maximum-depth-of-binary-tree.py",
           "sha": "e7cdfbf8286a3b51a9f1e977b21cf7105b1f6df9",
-          "lastSyncedAt": "2026-11-19T16:58:48.578Z"
+          "lastSyncedAt": "2026-11-28T20:55:15.250Z"
         }
       ]
     },
