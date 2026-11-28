@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-11-28T20:51:14.261Z",
+  "updatedAt": "2026-11-28T20:51:21.240Z",
   "problems": [
     {
       "frontendId": "1",
@@ -544,6 +544,26 @@
           "path": "1156-swap-for-longest-repeated-character-substring/1156-swap-for-longest-repeated-character-substring.py",
           "sha": "712b895b33337399a22110cd5c5b29baa0724a50",
           "lastSyncedAt": "2026-11-17T14:40:05.590Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1348",
+      "title": "Tweet Counts Per Frequency",
+      "slug": "tweet-counts-per-frequency",
+      "problemName": "1348-tweet-counts-per-frequency",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/tweet-counts-per-frequency/",
+      "folderPath": "1348-tweet-counts-per-frequency/",
+      "readmePath": "1348-tweet-counts-per-frequency/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "1348-tweet-counts-per-frequency.py",
+          "path": "1348-tweet-counts-per-frequency/1348-tweet-counts-per-frequency.py",
+          "sha": "f9a5a838e10802c253bd4362f7e2967333019d46",
+          "lastSyncedAt": "2026-11-28T20:51:21.240Z"
         }
       ]
     },
