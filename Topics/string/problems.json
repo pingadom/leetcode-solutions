@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-11-28T20:57:56.698Z",
+  "updatedAt": "2026-11-28T20:58:01.289Z",
   "problems": [
     {
       "frontendId": "3",
@@ -703,7 +703,7 @@
           "filename": "2911-minimum-changes-to-make-k-semi-palindromes.py",
           "path": "2911-minimum-changes-to-make-k-semi-palindromes/2911-minimum-changes-to-make-k-semi-palindromes.py",
           "sha": "5c8be9870cac4690edc292bf957ff94635da7685",
-          "lastSyncedAt": "2026-11-17T13:43:24.793Z"
+          "lastSyncedAt": "2026-11-28T20:58:01.289Z"
         }
       ]
     },
