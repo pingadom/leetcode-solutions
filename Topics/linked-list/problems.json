@@ -5,7 +5,7 @@
     "name": "Linked List",
     "tagId": "7"
   },
-  "updatedAt": "2026-11-28T20:51:05.212Z",
+  "updatedAt": "2026-11-28T20:51:31.000Z",
   "problems": [
     {
       "frontendId": "2",
@@ -184,6 +184,26 @@
           "path": "0206-reverse-linked-list/0206-reverse-linked-list.py",
           "sha": "91fc44e3837a702132cf9faa2d28acbfb21225a9",
           "lastSyncedAt": "2026-11-25T16:44:29.911Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "355",
+      "title": "Design Twitter",
+      "slug": "design-twitter",
+      "problemName": "0355-design-twitter",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/design-twitter/",
+      "folderPath": "0355-design-twitter/",
+      "readmePath": "0355-design-twitter/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0355-design-twitter.py",
+          "path": "0355-design-twitter/0355-design-twitter.py",
+          "sha": "6373ac374966ee45afae0e6e3f125270cd520835",
+          "lastSyncedAt": "2026-11-28T20:51:31.000Z"
         }
       ]
     },
