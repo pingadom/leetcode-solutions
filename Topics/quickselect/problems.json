@@ -5,8 +5,28 @@
     "name": "Quickselect",
     "tagId": "61069"
   },
-  "updatedAt": "2026-11-17T20:41:18.091Z",
+  "updatedAt": "2026-11-28T20:54:41.700Z",
   "problems": [
+    {
+      "frontendId": "215",
+      "title": "Kth Largest Element in an Array",
+      "slug": "kth-largest-element-in-an-array",
+      "problemName": "0215-kth-largest-element-in-an-array",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/kth-largest-element-in-an-array/",
+      "folderPath": "0215-kth-largest-element-in-an-array/",
+      "readmePath": "0215-kth-largest-element-in-an-array/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0215-kth-largest-element-in-an-array.py",
+          "path": "0215-kth-largest-element-in-an-array/0215-kth-largest-element-in-an-array.py",
+          "sha": "600bd3b3819084c7e27124d2c51198164e65f2b6",
+          "lastSyncedAt": "2026-11-28T20:54:41.700Z"
+        }
+      ]
+    },
     {
       "frontendId": "347",
       "title": "Top K Frequent Elements",
