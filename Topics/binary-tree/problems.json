@@ -5,7 +5,7 @@
     "name": "Binary Tree",
     "tagId": "61057"
   },
-  "updatedAt": "2026-11-28T20:54:48.454Z",
+  "updatedAt": "2026-11-28T20:54:56.849Z",
   "problems": [
     {
       "frontendId": "94",
@@ -43,7 +43,7 @@
           "filename": "0098-validate-binary-search-tree.py",
           "path": "0098-validate-binary-search-tree/0098-validate-binary-search-tree.py",
           "sha": "c7c0656ce693f440543c268e35a24d6323ded152",
-          "lastSyncedAt": "2026-11-19T18:03:31.745Z"
+          "lastSyncedAt": "2026-11-28T20:54:56.849Z"
         }
       ]
     },
