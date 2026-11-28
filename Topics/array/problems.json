@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-11-28T20:56:38.417Z",
+  "updatedAt": "2026-11-28T20:56:45.928Z",
   "problems": [
     {
       "frontendId": "1",
@@ -723,7 +723,7 @@
           "filename": "0209-minimum-size-subarray-sum.py",
           "path": "0209-minimum-size-subarray-sum/0209-minimum-size-subarray-sum.py",
           "sha": "10904be31f28a9d631848f73e39dfe5c5f83476d",
-          "lastSyncedAt": "2026-11-18T16:31:43.510Z"
+          "lastSyncedAt": "2026-11-28T20:56:45.928Z"
         }
       ]
     },
