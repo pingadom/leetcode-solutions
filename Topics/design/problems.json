@@ -5,7 +5,7 @@
     "name": "Design",
     "tagId": "25"
   },
-  "updatedAt": "2026-11-28T20:51:21.240Z",
+  "updatedAt": "2026-11-28T20:51:31.000Z",
   "problems": [
     {
       "frontendId": "146",
@@ -104,6 +104,26 @@
           "path": "0303-range-sum-query-immutable/0303-range-sum-query-immutable.py",
           "sha": "07d0fb60bc8480d925b78c0c75edba88df882b3e",
           "lastSyncedAt": "2026-11-18T14:58:51.414Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "355",
+      "title": "Design Twitter",
+      "slug": "design-twitter",
+      "problemName": "0355-design-twitter",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/design-twitter/",
+      "folderPath": "0355-design-twitter/",
+      "readmePath": "0355-design-twitter/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0355-design-twitter.py",
+          "path": "0355-design-twitter/0355-design-twitter.py",
+          "sha": "6373ac374966ee45afae0e6e3f125270cd520835",
+          "lastSyncedAt": "2026-11-28T20:51:31.000Z"
         }
       ]
     },
