@@ -5,7 +5,7 @@
     "name": "Sliding Window",
     "tagId": "55821"
   },
-  "updatedAt": "2026-11-28T20:52:31.433Z",
+  "updatedAt": "2026-11-28T20:52:36.764Z",
   "problems": [
     {
       "frontendId": "3",
@@ -123,7 +123,7 @@
           "filename": "0424-longest-repeating-character-replacement.py",
           "path": "0424-longest-repeating-character-replacement/0424-longest-repeating-character-replacement.py",
           "sha": "00e1199720880a9b7b92801954dd6c5c30f7f1b9",
-          "lastSyncedAt": "2026-11-26T15:37:06.652Z"
+          "lastSyncedAt": "2026-11-28T20:52:36.764Z"
         }
       ]
     },
