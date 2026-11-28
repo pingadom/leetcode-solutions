@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-11-28T21:54:48.612Z",
+  "updatedAt": "2026-11-28T22:36:20.940Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1364,6 +1364,26 @@
           "path": "1882-process-tasks-using-servers/1882-process-tasks-using-servers.py",
           "sha": "a22f6f9711787e9c47f27810835b3a68f659091a",
           "lastSyncedAt": "2026-11-28T21:01:03.175Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2353",
+      "title": "Design a Food Rating System",
+      "slug": "design-a-food-rating-system",
+      "problemName": "2353-design-a-food-rating-system",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/design-a-food-rating-system/",
+      "folderPath": "2353-design-a-food-rating-system/",
+      "readmePath": "2353-design-a-food-rating-system/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "2353-design-a-food-rating-system.py",
+          "path": "2353-design-a-food-rating-system/2353-design-a-food-rating-system.py",
+          "sha": "7b18650fdf6095a5322eec7cdfb3948828ad3290",
+          "lastSyncedAt": "2026-11-28T22:36:20.940Z"
         }
       ]
     },
