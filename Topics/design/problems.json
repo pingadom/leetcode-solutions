@@ -5,7 +5,7 @@
     "name": "Design",
     "tagId": "25"
   },
-  "updatedAt": "2026-11-28T20:51:31.000Z",
+  "updatedAt": "2026-11-28T20:51:38.111Z",
   "problems": [
     {
       "frontendId": "146",
@@ -144,6 +144,26 @@
           "path": "0535-encode-and-decode-tinyurl/0535-encode-and-decode-tinyurl.py",
           "sha": "127ae34386d78221f0043a55c44ce331661c64a8",
           "lastSyncedAt": "2026-11-28T20:50:52.112Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "622",
+      "title": "Design Circular Queue",
+      "slug": "design-circular-queue",
+      "problemName": "0622-design-circular-queue",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/design-circular-queue/",
+      "folderPath": "0622-design-circular-queue/",
+      "readmePath": "0622-design-circular-queue/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0622-design-circular-queue.py",
+          "path": "0622-design-circular-queue/0622-design-circular-queue.py",
+          "sha": "d77fc68901e71964f113233e958f55ddf978a6a1",
+          "lastSyncedAt": "2026-11-28T20:51:38.111Z"
         }
       ]
     },
