@@ -5,7 +5,7 @@
     "name": "Concurrency",
     "tagId": "61045"
   },
-  "updatedAt": "2026-11-28T21:18:03.500Z",
+  "updatedAt": "2026-11-28T21:28:00.569Z",
   "problems": [
     {
       "frontendId": "1114",
@@ -24,6 +24,26 @@
           "path": "1114-print-in-order/1114-print-in-order.py",
           "sha": "e36ec4ee21f409c1c932ad0560cad99d5a2b8b21",
           "lastSyncedAt": "2026-11-28T21:07:20.551Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1195",
+      "title": "Fizz Buzz Multithreaded",
+      "slug": "fizz-buzz-multithreaded",
+      "problemName": "1195-fizz-buzz-multithreaded",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/fizz-buzz-multithreaded/",
+      "folderPath": "1195-fizz-buzz-multithreaded/",
+      "readmePath": "1195-fizz-buzz-multithreaded/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "1195-fizz-buzz-multithreaded.py",
+          "path": "1195-fizz-buzz-multithreaded/1195-fizz-buzz-multithreaded.py",
+          "sha": "37dae8ae56bf5a9cedd0007261a8db218a2233d5",
+          "lastSyncedAt": "2026-11-28T21:28:00.569Z"
         }
       ]
     },
