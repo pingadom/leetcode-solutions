@@ -5,7 +5,7 @@
     "name": "Heap (Priority Queue)",
     "tagId": "61050"
   },
-  "updatedAt": "2026-11-27T15:39:17.972Z",
+  "updatedAt": "2026-11-28T20:51:31.000Z",
   "problems": [
     {
       "frontendId": "23",
@@ -104,6 +104,26 @@
           "path": "0347-top-k-frequent-elements/0347-top-k-frequent-elements.py",
           "sha": "390da85e6d05fb0bccef501610062155c1282d16",
           "lastSyncedAt": "2026-11-17T20:41:18.091Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "355",
+      "title": "Design Twitter",
+      "slug": "design-twitter",
+      "problemName": "0355-design-twitter",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/design-twitter/",
+      "folderPath": "0355-design-twitter/",
+      "readmePath": "0355-design-twitter/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0355-design-twitter.py",
+          "path": "0355-design-twitter/0355-design-twitter.py",
+          "sha": "6373ac374966ee45afae0e6e3f125270cd520835",
+          "lastSyncedAt": "2026-11-28T20:51:31.000Z"
         }
       ]
     },
