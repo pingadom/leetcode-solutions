@@ -5,8 +5,28 @@
     "name": "Union-Find",
     "tagId": "23"
   },
-  "updatedAt": "2026-11-15T14:14:15.186Z",
+  "updatedAt": "2026-11-28T20:56:26.007Z",
   "problems": [
+    {
+      "frontendId": "128",
+      "title": "Longest Consecutive Sequence",
+      "slug": "longest-consecutive-sequence",
+      "problemName": "0128-longest-consecutive-sequence",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/longest-consecutive-sequence/",
+      "folderPath": "0128-longest-consecutive-sequence/",
+      "readmePath": "0128-longest-consecutive-sequence/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0128-longest-consecutive-sequence.py",
+          "path": "0128-longest-consecutive-sequence/0128-longest-consecutive-sequence.py",
+          "sha": "ad45ac3ae01fd053a5a608171abf638ee361f580",
+          "lastSyncedAt": "2026-11-28T20:56:26.007Z"
+        }
+      ]
+    },
     {
       "frontendId": "1254",
       "title": "Number of Closed Islands",
