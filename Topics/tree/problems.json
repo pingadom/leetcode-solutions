@@ -5,7 +5,7 @@
     "name": "Tree",
     "tagId": "20"
   },
-  "updatedAt": "2026-11-21T20:48:15.753Z",
+  "updatedAt": "2026-11-28T20:53:53.431Z",
   "problems": [
     {
       "frontendId": "94",
@@ -143,7 +143,7 @@
           "filename": "3331-find-subtree-sizes-after-changes.py",
           "path": "3331-find-subtree-sizes-after-changes/3331-find-subtree-sizes-after-changes.py",
           "sha": "69fc063b318140cc05364f966c810e75508d03c9",
-          "lastSyncedAt": "2026-11-21T20:48:15.753Z"
+          "lastSyncedAt": "2026-11-28T20:53:53.431Z"
         }
       ]
     }
