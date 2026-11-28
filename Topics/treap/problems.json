@@ -5,7 +5,7 @@
     "name": "Treap",
     "tagId": "83721"
   },
-  "updatedAt": "2026-11-27T15:39:17.972Z",
+  "updatedAt": "2026-11-28T20:51:43.753Z",
   "problems": [
     {
       "frontendId": "480",
@@ -23,7 +23,7 @@
           "filename": "0480-sliding-window-median.py",
           "path": "0480-sliding-window-median/0480-sliding-window-median.py",
           "sha": "91082d1cebc8f9952c8867f244e3fa15d372a3d9",
-          "lastSyncedAt": "2026-11-27T15:39:17.972Z"
+          "lastSyncedAt": "2026-11-28T20:51:43.753Z"
         }
       ]
     }
