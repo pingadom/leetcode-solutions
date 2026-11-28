@@ -5,7 +5,7 @@
     "name": "Concurrency",
     "tagId": "61045"
   },
-  "updatedAt": "2026-11-28T21:07:20.551Z",
+  "updatedAt": "2026-11-28T21:18:03.500Z",
   "problems": [
     {
       "frontendId": "1114",
@@ -24,6 +24,26 @@
           "path": "1114-print-in-order/1114-print-in-order.py",
           "sha": "e36ec4ee21f409c1c932ad0560cad99d5a2b8b21",
           "lastSyncedAt": "2026-11-28T21:07:20.551Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1226",
+      "title": "The Dining Philosophers",
+      "slug": "the-dining-philosophers",
+      "problemName": "1226-the-dining-philosophers",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/the-dining-philosophers/",
+      "folderPath": "1226-the-dining-philosophers/",
+      "readmePath": "1226-the-dining-philosophers/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "1226-the-dining-philosophers.py",
+          "path": "1226-the-dining-philosophers/1226-the-dining-philosophers.py",
+          "sha": "af22ca49d8788e5727825e919de628848b504e3d",
+          "lastSyncedAt": "2026-11-28T21:18:03.500Z"
         }
       ]
     }
