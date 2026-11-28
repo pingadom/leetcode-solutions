@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-11-28T21:54:48.612Z",
+  "updatedAt": "2026-11-28T22:36:20.940Z",
   "problems": [
     {
       "frontendId": "1",
@@ -684,6 +684,26 @@
           "path": "2034-stock-price-fluctuation/2034-stock-price-fluctuation.py",
           "sha": "a898f1ab40b03177c7a128f213998295f05f9da7",
           "lastSyncedAt": "2026-11-28T20:51:56.234Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2353",
+      "title": "Design a Food Rating System",
+      "slug": "design-a-food-rating-system",
+      "problemName": "2353-design-a-food-rating-system",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/design-a-food-rating-system/",
+      "folderPath": "2353-design-a-food-rating-system/",
+      "readmePath": "2353-design-a-food-rating-system/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "2353-design-a-food-rating-system.py",
+          "path": "2353-design-a-food-rating-system/2353-design-a-food-rating-system.py",
+          "sha": "7b18650fdf6095a5322eec7cdfb3948828ad3290",
+          "lastSyncedAt": "2026-11-28T22:36:20.940Z"
         }
       ]
     },
