@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 146 | 37 | 87 | 22 |
+| 147 | 37 | 88 | 22 |
 
 ## Activity
 
@@ -28,29 +28,29 @@ Contains topicwise list of solved problems.
 | 2026-11-25 | 6 |
 | 2026-11-26 | 13 |
 | 2026-11-27 | 3 |
-| 2026-11-28 | 11 |
+| 2026-11-28 | 12 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 78 | 53% |
-| String | 37 | 25% |
-| Hash Table | 36 | 25% |
+| Array | 79 | 54% |
+| String | 38 | 26% |
+| Hash Table | 37 | 25% |
 | Math | 21 | 14% |
-| Design | 18 | 12% |
+| Design | 19 | 13% |
 | Sorting | 18 | 12% |
 | Two Pointers | 17 | 12% |
 | Dynamic Programming | 16 | 11% |
+| Heap (Priority Queue) | 16 | 11% |
 | Sliding Window | 16 | 11% |
-| Heap (Priority Queue) | 15 | 10% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
 | [Algorithm X](Topics/algorithm-x/) | 3 |
-| [Array](Topics/array/) | 78 |
+| [Array](Topics/array/) | 79 |
 | [Backtracking](Topics/backtracking/) | 11 |
 | [Binary Search](Topics/binary-search/) | 12 |
 | [Binary Search Tree](Topics/binary-search-tree/) | 2 |
@@ -65,7 +65,7 @@ Contains topicwise list of solved problems.
 | [Dancing Links](Topics/dancing-links/) | 1 |
 | [Data Stream](Topics/data-stream/) | 7 |
 | [Depth-First Search](Topics/depth-first-search/) | 9 |
-| [Design](Topics/design/) | 18 |
+| [Design](Topics/design/) | 19 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 4 |
 | [Doubly-Linked List](Topics/doubly-linked-list/) | 3 |
 | [DP on Trees](Topics/dp-on-trees/) | 1 |
@@ -74,8 +74,8 @@ Contains topicwise list of solved problems.
 | [Floyd's Cycle Finding Algorithm](Topics/floyds-cycle-finding-algorithm/) | 1 |
 | [Greedy](Topics/greedy/) | 7 |
 | [Hash Function](Topics/hash-function/) | 1 |
-| [Hash Table](Topics/hash-table/) | 36 |
-| [Heap (Priority Queue)](Topics/heap-priority-queue/) | 15 |
+| [Hash Table](Topics/hash-table/) | 37 |
+| [Heap (Priority Queue)](Topics/heap-priority-queue/) | 16 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 1 |
 | [Linked List](Topics/linked-list/) | 14 |
 | [Manacher](Topics/manacher/) | 1 |
@@ -86,7 +86,7 @@ Contains topicwise list of solved problems.
 | [Monotonic Queue](Topics/monotonic-queue/) | 3 |
 | [Monotonic Stack](Topics/monotonic-stack/) | 7 |
 | [Number Theory](Topics/number-theory/) | 1 |
-| [Ordered Set](Topics/ordered-set/) | 4 |
+| [Ordered Set](Topics/ordered-set/) | 5 |
 | [Prefix Sum](Topics/prefix-sum/) | 7 |
 | [Queue](Topics/queue/) | 7 |
 | [Quickselect](Topics/quickselect/) | 2 |
@@ -98,7 +98,7 @@ Contains topicwise list of solved problems.
 | [Sliding Window](Topics/sliding-window/) | 16 |
 | [Sorting](Topics/sorting/) | 18 |
 | [Stack](Topics/stack/) | 14 |
-| [String](Topics/string/) | 37 |
+| [String](Topics/string/) | 38 |
 | [String Matching](Topics/string-matching/) | 1 |
 | [Tournament Sort](Topics/tournament-sort/) | 1 |
 | [Treap](Topics/treap/) | 1 |
