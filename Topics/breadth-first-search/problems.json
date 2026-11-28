@@ -5,7 +5,7 @@
     "name": "Breadth-First Search",
     "tagId": "22"
   },
-  "updatedAt": "2026-11-19T17:30:30.835Z",
+  "updatedAt": "2026-11-28T20:55:07.181Z",
   "problems": [
     {
       "frontendId": "102",
@@ -23,7 +23,7 @@
           "filename": "0102-binary-tree-level-order-traversal.py",
           "path": "0102-binary-tree-level-order-traversal/0102-binary-tree-level-order-traversal.py",
           "sha": "1c40c745ba2689485cc318edb871be108ec75955",
-          "lastSyncedAt": "2026-11-19T17:30:30.835Z"
+          "lastSyncedAt": "2026-11-28T20:55:07.181Z"
         }
       ]
     },
