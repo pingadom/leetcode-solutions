@@ -5,7 +5,7 @@
     "name": "Data Stream",
     "tagId": "61063"
   },
-  "updatedAt": "2026-11-28T21:01:22.692Z",
+  "updatedAt": "2026-11-29T15:20:36.136Z",
   "problems": [
     {
       "frontendId": "295",
@@ -44,6 +44,26 @@
           "path": "0703-kth-largest-element-in-a-stream/0703-kth-largest-element-in-a-stream.py",
           "sha": "990b119e3dc4dcfa7d22aca62f2fa6b8a8bde94a",
           "lastSyncedAt": "2026-11-28T20:54:48.454Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "901",
+      "title": "Online Stock Span",
+      "slug": "online-stock-span",
+      "problemName": "0901-online-stock-span",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/online-stock-span/",
+      "folderPath": "0901-online-stock-span/",
+      "readmePath": "0901-online-stock-span/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0901-online-stock-span.py",
+          "path": "0901-online-stock-span/0901-online-stock-span.py",
+          "sha": "9eede2eb5dc09172aeb151ad6ac40633d2ef9650",
+          "lastSyncedAt": "2026-11-29T15:20:36.136Z"
         }
       ]
     },
