@@ -5,7 +5,7 @@
     "name": "Stack",
     "tagId": "15"
   },
-  "updatedAt": "2026-11-28T21:02:13.141Z",
+  "updatedAt": "2026-11-29T15:20:36.136Z",
   "problems": [
     {
       "frontendId": "20",
@@ -224,6 +224,26 @@
           "path": "0853-car-fleet/0853-car-fleet.py",
           "sha": "aa40ad7b7aacf3ef8eab13bb8e99a96e9b03702c",
           "lastSyncedAt": "2026-11-28T20:53:01.129Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "901",
+      "title": "Online Stock Span",
+      "slug": "online-stock-span",
+      "problemName": "0901-online-stock-span",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/online-stock-span/",
+      "folderPath": "0901-online-stock-span/",
+      "readmePath": "0901-online-stock-span/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0901-online-stock-span.py",
+          "path": "0901-online-stock-span/0901-online-stock-span.py",
+          "sha": "9eede2eb5dc09172aeb151ad6ac40633d2ef9650",
+          "lastSyncedAt": "2026-11-29T15:20:36.136Z"
         }
       ]
     },
