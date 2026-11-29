@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 149 | 37 | 90 | 22 |
+| 150 | 37 | 91 | 22 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 6 days | 16 days | 27 |
+| 7 days | 16 days | 28 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-11-14 | 6 |
 | 2026-11-15 | 3 |
 | 2026-11-16 | 13 |
 | 2026-11-17 | 8 |
@@ -29,15 +28,16 @@ Contains topicwise list of solved problems.
 | 2026-11-26 | 13 |
 | 2026-11-27 | 3 |
 | 2026-11-28 | 14 |
+| 2026-11-29 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
 | Array | 79 | 53% |
-| Hash Table | 38 | 26% |
-| String | 38 | 26% |
-| Design | 21 | 14% |
+| Hash Table | 38 | 25% |
+| String | 38 | 25% |
+| Design | 22 | 15% |
 | Math | 21 | 14% |
 | Heap (Priority Queue) | 18 | 12% |
 | Sorting | 18 | 12% |
@@ -63,9 +63,9 @@ Contains topicwise list of solved problems.
 | [Concurrency](Topics/concurrency/) | 4 |
 | [Counting](Topics/counting/) | 4 |
 | [Dancing Links](Topics/dancing-links/) | 1 |
-| [Data Stream](Topics/data-stream/) | 7 |
+| [Data Stream](Topics/data-stream/) | 8 |
 | [Depth-First Search](Topics/depth-first-search/) | 9 |
-| [Design](Topics/design/) | 21 |
+| [Design](Topics/design/) | 22 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 4 |
 | [Doubly-Linked List](Topics/doubly-linked-list/) | 3 |
 | [DP on Trees](Topics/dp-on-trees/) | 1 |
@@ -84,7 +84,7 @@ Contains topicwise list of solved problems.
 | [Memoization](Topics/memoization/) | 1 |
 | [Merge Sort](Topics/merge-sort/) | 1 |
 | [Monotonic Queue](Topics/monotonic-queue/) | 3 |
-| [Monotonic Stack](Topics/monotonic-stack/) | 7 |
+| [Monotonic Stack](Topics/monotonic-stack/) | 8 |
 | [Number Theory](Topics/number-theory/) | 1 |
 | [Ordered Set](Topics/ordered-set/) | 6 |
 | [Prefix Sum](Topics/prefix-sum/) | 7 |
@@ -97,7 +97,7 @@ Contains topicwise list of solved problems.
 | [Simulation](Topics/simulation/) | 4 |
 | [Sliding Window](Topics/sliding-window/) | 16 |
 | [Sorting](Topics/sorting/) | 18 |
-| [Stack](Topics/stack/) | 14 |
+| [Stack](Topics/stack/) | 15 |
 | [String](Topics/string/) | 38 |
 | [String Matching](Topics/string-matching/) | 1 |
 | [Tournament Sort](Topics/tournament-sort/) | 1 |
