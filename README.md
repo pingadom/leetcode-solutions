@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 150 | 37 | 91 | 22 |
+| 151 | 37 | 92 | 22 |
 
 ## Activity
 
@@ -28,19 +28,19 @@ Contains topicwise list of solved problems.
 | 2026-11-26 | 13 |
 | 2026-11-27 | 3 |
 | 2026-11-28 | 14 |
-| 2026-11-29 | 1 |
+| 2026-11-29 | 2 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 79 | 53% |
+| Array | 80 | 53% |
 | Hash Table | 38 | 25% |
 | String | 38 | 25% |
 | Design | 22 | 15% |
 | Math | 21 | 14% |
-| Heap (Priority Queue) | 18 | 12% |
-| Sorting | 18 | 12% |
+| Heap (Priority Queue) | 19 | 13% |
+| Sorting | 19 | 13% |
 | Two Pointers | 17 | 11% |
 | Dynamic Programming | 16 | 11% |
 | Sliding Window | 16 | 11% |
@@ -50,7 +50,7 @@ Contains topicwise list of solved problems.
 | Topic | Problems |
 | --- | ---: |
 | [Algorithm X](Topics/algorithm-x/) | 3 |
-| [Array](Topics/array/) | 79 |
+| [Array](Topics/array/) | 80 |
 | [Backtracking](Topics/backtracking/) | 11 |
 | [Binary Search](Topics/binary-search/) | 12 |
 | [Binary Search Tree](Topics/binary-search-tree/) | 2 |
@@ -75,7 +75,7 @@ Contains topicwise list of solved problems.
 | [Greedy](Topics/greedy/) | 7 |
 | [Hash Function](Topics/hash-function/) | 1 |
 | [Hash Table](Topics/hash-table/) | 38 |
-| [Heap (Priority Queue)](Topics/heap-priority-queue/) | 18 |
+| [Heap (Priority Queue)](Topics/heap-priority-queue/) | 19 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 1 |
 | [Linked List](Topics/linked-list/) | 14 |
 | [Manacher](Topics/manacher/) | 1 |
@@ -96,7 +96,7 @@ Contains topicwise list of solved problems.
 | [Segment Tree](Topics/segment-tree/) | 1 |
 | [Simulation](Topics/simulation/) | 4 |
 | [Sliding Window](Topics/sliding-window/) | 16 |
-| [Sorting](Topics/sorting/) | 18 |
+| [Sorting](Topics/sorting/) | 19 |
 | [Stack](Topics/stack/) | 15 |
 | [String](Topics/string/) | 38 |
 | [String Matching](Topics/string-matching/) | 1 |
