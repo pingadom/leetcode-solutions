@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-11-28T21:01:05.938Z",
+  "updatedAt": "2026-11-29T15:51:05.091Z",
   "problems": [
     {
       "frontendId": "15",
@@ -304,6 +304,26 @@
           "path": "1383-maximum-performance-of-a-team/1383-maximum-performance-of-a-team.py",
           "sha": "84e544b2b144a7e4d49a68146c44950e94919411",
           "lastSyncedAt": "2026-11-28T20:57:51.341Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1834",
+      "title": "Single-Threaded CPU",
+      "slug": "single-threaded-cpu",
+      "problemName": "1834-single-threaded-cpu",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/single-threaded-cpu/",
+      "folderPath": "1834-single-threaded-cpu/",
+      "readmePath": "1834-single-threaded-cpu/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "1834-single-threaded-cpu.py",
+          "path": "1834-single-threaded-cpu/1834-single-threaded-cpu.py",
+          "sha": "be0aa1ca75fc4cf71620d1f85417862cb0dfed7c",
+          "lastSyncedAt": "2026-11-29T15:51:05.091Z"
         }
       ]
     },
