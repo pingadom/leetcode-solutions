@@ -5,7 +5,7 @@
     "name": "Design",
     "tagId": "25"
   },
-  "updatedAt": "2026-11-30T16:15:45.652Z",
+  "updatedAt": "2026-11-30T19:21:49.884Z",
   "problems": [
     {
       "frontendId": "146",
@@ -144,6 +144,26 @@
           "path": "0380-insert-delete-getrandom-o1/0380-insert-delete-getrandom-o1.py",
           "sha": "e32e59c909b31e6114ca609eabfb56e80031e9df",
           "lastSyncedAt": "2026-11-28T21:54:48.612Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "460",
+      "title": "LFU Cache",
+      "slug": "lfu-cache",
+      "problemName": "0460-lfu-cache",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/lfu-cache/",
+      "folderPath": "0460-lfu-cache/",
+      "readmePath": "0460-lfu-cache/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0460-lfu-cache.py",
+          "path": "0460-lfu-cache/0460-lfu-cache.py",
+          "sha": "07ef9122bde13ca98b6c21c7c702f83473b92136",
+          "lastSyncedAt": "2026-11-30T19:21:49.884Z"
         }
       ]
     },
