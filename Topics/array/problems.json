@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-11-30T14:05:52.586Z",
+  "updatedAt": "2026-11-30T14:29:55.213Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1604,6 +1604,26 @@
           "path": "3420-count-non-decreasing-subarrays-after-k-operations/3420-count-non-decreasing-subarrays-after-k-operations.py",
           "sha": "0757e3dd84fee0c001aaac81f5c8fd8b5d5e7b14",
           "lastSyncedAt": "2026-11-28T20:59:37.828Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3508",
+      "title": "Implement Router",
+      "slug": "implement-router",
+      "problemName": "3508-implement-router",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/implement-router/",
+      "folderPath": "3508-implement-router/",
+      "readmePath": "3508-implement-router/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "3508-implement-router.py",
+          "path": "3508-implement-router/3508-implement-router.py",
+          "sha": "e9cb32e18c4feeba09de649c51983376bc6c2f5e",
+          "lastSyncedAt": "2026-11-30T14:29:55.213Z"
         }
       ]
     },
