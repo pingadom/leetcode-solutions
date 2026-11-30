@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-11-28T21:01:43.911Z",
+  "updatedAt": "2026-11-30T14:29:55.213Z",
   "problems": [
     {
       "frontendId": "4",
@@ -244,6 +244,26 @@
           "path": "1348-tweet-counts-per-frequency/1348-tweet-counts-per-frequency.py",
           "sha": "f9a5a838e10802c253bd4362f7e2967333019d46",
           "lastSyncedAt": "2026-11-28T20:51:21.240Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3508",
+      "title": "Implement Router",
+      "slug": "implement-router",
+      "problemName": "3508-implement-router",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/implement-router/",
+      "folderPath": "3508-implement-router/",
+      "readmePath": "3508-implement-router/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "3508-implement-router.py",
+          "path": "3508-implement-router/3508-implement-router.py",
+          "sha": "e9cb32e18c4feeba09de649c51983376bc6c2f5e",
+          "lastSyncedAt": "2026-11-30T14:29:55.213Z"
         }
       ]
     }
