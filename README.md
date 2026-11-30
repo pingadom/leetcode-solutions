@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 154 | 37 | 94 | 23 |
+| 155 | 37 | 94 | 24 |
 
 ## Activity
 
@@ -28,18 +28,18 @@ Contains topicwise list of solved problems.
 | 2026-11-27 | 3 |
 | 2026-11-28 | 14 |
 | 2026-11-29 | 2 |
-| 2026-11-30 | 3 |
+| 2026-11-30 | 4 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
 | Array | 83 | 54% |
-| Hash Table | 41 | 27% |
+| Hash Table | 41 | 26% |
 | String | 38 | 25% |
-| Design | 25 | 16% |
+| Design | 26 | 17% |
+| Heap (Priority Queue) | 21 | 14% |
 | Math | 21 | 14% |
-| Heap (Priority Queue) | 20 | 13% |
 | Sorting | 19 | 12% |
 | Two Pointers | 17 | 11% |
 | Dynamic Programming | 16 | 10% |
@@ -63,9 +63,9 @@ Contains topicwise list of solved problems.
 | [Concurrency](Topics/concurrency/) | 4 |
 | [Counting](Topics/counting/) | 4 |
 | [Dancing Links](Topics/dancing-links/) | 1 |
-| [Data Stream](Topics/data-stream/) | 8 |
+| [Data Stream](Topics/data-stream/) | 9 |
 | [Depth-First Search](Topics/depth-first-search/) | 9 |
-| [Design](Topics/design/) | 25 |
+| [Design](Topics/design/) | 26 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 4 |
 | [Doubly-Linked List](Topics/doubly-linked-list/) | 3 |
 | [DP on Trees](Topics/dp-on-trees/) | 1 |
@@ -75,7 +75,7 @@ Contains topicwise list of solved problems.
 | [Greedy](Topics/greedy/) | 7 |
 | [Hash Function](Topics/hash-function/) | 1 |
 | [Hash Table](Topics/hash-table/) | 41 |
-| [Heap (Priority Queue)](Topics/heap-priority-queue/) | 20 |
+| [Heap (Priority Queue)](Topics/heap-priority-queue/) | 21 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 1 |
 | [Linked List](Topics/linked-list/) | 14 |
 | [Manacher](Topics/manacher/) | 1 |
@@ -86,9 +86,9 @@ Contains topicwise list of solved problems.
 | [Monotonic Queue](Topics/monotonic-queue/) | 3 |
 | [Monotonic Stack](Topics/monotonic-stack/) | 8 |
 | [Number Theory](Topics/number-theory/) | 1 |
-| [Ordered Set](Topics/ordered-set/) | 8 |
+| [Ordered Set](Topics/ordered-set/) | 9 |
 | [Prefix Sum](Topics/prefix-sum/) | 7 |
-| [Queue](Topics/queue/) | 8 |
+| [Queue](Topics/queue/) | 9 |
 | [Quickselect](Topics/quickselect/) | 2 |
 | [Randomized](Topics/randomized/) | 1 |
 | [Range Minimum/Maximum Query](Topics/range-minimum-maximum-query/) | 2 |
@@ -101,7 +101,7 @@ Contains topicwise list of solved problems.
 | [String](Topics/string/) | 38 |
 | [String Matching](Topics/string-matching/) | 1 |
 | [Tournament Sort](Topics/tournament-sort/) | 1 |
-| [Treap](Topics/treap/) | 1 |
+| [Treap](Topics/treap/) | 2 |
 | [Tree](Topics/tree/) | 7 |
 | [Trie](Topics/trie/) | 2 |
 | [Two Pointers](Topics/two-pointers/) | 17 |
