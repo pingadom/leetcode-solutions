@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-11-30T13:43:18.088Z",
+  "updatedAt": "2026-11-30T14:03:13.180Z",
   "problems": [
     {
       "frontendId": "1",
@@ -704,6 +704,26 @@
           "path": "2034-stock-price-fluctuation/2034-stock-price-fluctuation.py",
           "sha": "a898f1ab40b03177c7a128f213998295f05f9da7",
           "lastSyncedAt": "2026-11-28T20:51:56.234Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2043",
+      "title": "Simple Bank System",
+      "slug": "simple-bank-system",
+      "problemName": "2043-simple-bank-system",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/simple-bank-system/",
+      "folderPath": "2043-simple-bank-system/",
+      "readmePath": "2043-simple-bank-system/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "2043-simple-bank-system.py",
+          "path": "2043-simple-bank-system/2043-simple-bank-system.py",
+          "sha": "90aab60137a5f7e95e008f4cfcf112a3016a902d",
+          "lastSyncedAt": "2026-11-30T14:03:13.180Z"
         }
       ]
     },
