@@ -5,7 +5,7 @@
     "name": "Data Stream",
     "tagId": "61063"
   },
-  "updatedAt": "2026-11-29T15:21:35.600Z",
+  "updatedAt": "2026-11-30T15:18:14.963Z",
   "problems": [
     {
       "frontendId": "295",
@@ -144,6 +144,26 @@
           "path": "1656-design-an-ordered-stream/1656-design-an-ordered-stream.py",
           "sha": "e6f863193dd5f1c93df534ef4798f69430ccde3e",
           "lastSyncedAt": "2026-11-28T20:51:14.261Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1825",
+      "title": "Finding MK Average",
+      "slug": "finding-mk-average",
+      "problemName": "1825-finding-mk-average",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/finding-mk-average/",
+      "folderPath": "1825-finding-mk-average/",
+      "readmePath": "1825-finding-mk-average/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "1825-finding-mk-average.py",
+          "path": "1825-finding-mk-average/1825-finding-mk-average.py",
+          "sha": "bf49375ef1d012aee810322afd12f8453e4d643f",
+          "lastSyncedAt": "2026-11-30T15:18:14.963Z"
         }
       ]
     },
