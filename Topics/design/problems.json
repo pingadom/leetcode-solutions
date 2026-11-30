@@ -5,7 +5,7 @@
     "name": "Design",
     "tagId": "25"
   },
-  "updatedAt": "2026-11-30T15:18:14.963Z",
+  "updatedAt": "2026-11-30T16:15:45.652Z",
   "problems": [
     {
       "frontendId": "146",
@@ -264,6 +264,26 @@
           "path": "0981-time-based-key-value-store/0981-time-based-key-value-store.py",
           "sha": "4828bc265fb6925642ade6f2e349c8548a559bac",
           "lastSyncedAt": "2026-11-28T20:52:08.735Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1146",
+      "title": "Snapshot Array",
+      "slug": "snapshot-array",
+      "problemName": "1146-snapshot-array",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/snapshot-array/",
+      "folderPath": "1146-snapshot-array/",
+      "readmePath": "1146-snapshot-array/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "1146-snapshot-array.py",
+          "path": "1146-snapshot-array/1146-snapshot-array.py",
+          "sha": "4423a7bd9a5915c51a259e2ff104e2e4a0b5de6c",
+          "lastSyncedAt": "2026-11-30T16:15:45.652Z"
         }
       ]
     },
