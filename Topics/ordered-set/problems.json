@@ -5,7 +5,7 @@
     "name": "Ordered Set",
     "tagId": "61070"
   },
-  "updatedAt": "2026-11-28T23:03:34.208Z",
+  "updatedAt": "2026-11-30T13:43:18.088Z",
   "problems": [
     {
       "frontendId": "1348",
@@ -64,6 +64,26 @@
           "path": "1606-find-servers-that-handled-most-number-of-requests/1606-find-servers-that-handled-most-number-of-requests.py",
           "sha": "98e8d0b7ccfab831e04546f997ffe45c6616dedf",
           "lastSyncedAt": "2026-11-28T21:00:36.508Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1912",
+      "title": "Design Movie Rental System",
+      "slug": "design-movie-rental-system",
+      "problemName": "1912-design-movie-rental-system",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/design-movie-rental-system/",
+      "folderPath": "1912-design-movie-rental-system/",
+      "readmePath": "1912-design-movie-rental-system/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "1912-design-movie-rental-system.py",
+          "path": "1912-design-movie-rental-system/1912-design-movie-rental-system.py",
+          "sha": "5481cf1aaada27eced64e14b50a7f923efd09dea",
+          "lastSyncedAt": "2026-11-30T13:43:18.088Z"
         }
       ]
     },
