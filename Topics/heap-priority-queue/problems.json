@@ -5,7 +5,7 @@
     "name": "Heap (Priority Queue)",
     "tagId": "61050"
   },
-  "updatedAt": "2026-11-30T13:43:18.088Z",
+  "updatedAt": "2026-11-30T15:18:14.963Z",
   "problems": [
     {
       "frontendId": "23",
@@ -264,6 +264,26 @@
           "path": "1801-number-of-orders-in-the-backlog/1801-number-of-orders-in-the-backlog.py",
           "sha": "edc3d418951080dace98e616212b8547bca29626",
           "lastSyncedAt": "2026-11-28T20:52:04.124Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1825",
+      "title": "Finding MK Average",
+      "slug": "finding-mk-average",
+      "problemName": "1825-finding-mk-average",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/finding-mk-average/",
+      "folderPath": "1825-finding-mk-average/",
+      "readmePath": "1825-finding-mk-average/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "1825-finding-mk-average.py",
+          "path": "1825-finding-mk-average/1825-finding-mk-average.py",
+          "sha": "bf49375ef1d012aee810322afd12f8453e4d643f",
+          "lastSyncedAt": "2026-11-30T15:18:14.963Z"
         }
       ]
     },
