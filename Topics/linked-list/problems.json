@@ -5,7 +5,7 @@
     "name": "Linked List",
     "tagId": "7"
   },
-  "updatedAt": "2026-11-28T21:01:48.952Z",
+  "updatedAt": "2026-11-30T19:21:49.884Z",
   "problems": [
     {
       "frontendId": "2",
@@ -204,6 +204,26 @@
           "path": "0355-design-twitter/0355-design-twitter.py",
           "sha": "6373ac374966ee45afae0e6e3f125270cd520835",
           "lastSyncedAt": "2026-11-28T20:51:31.000Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "460",
+      "title": "LFU Cache",
+      "slug": "lfu-cache",
+      "problemName": "0460-lfu-cache",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/lfu-cache/",
+      "folderPath": "0460-lfu-cache/",
+      "readmePath": "0460-lfu-cache/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0460-lfu-cache.py",
+          "path": "0460-lfu-cache/0460-lfu-cache.py",
+          "sha": "07ef9122bde13ca98b6c21c7c702f83473b92136",
+          "lastSyncedAt": "2026-11-30T19:21:49.884Z"
         }
       ]
     },
