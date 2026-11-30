@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 156 | 37 | 95 | 24 |
+| 157 | 37 | 95 | 25 |
 
 ## Activity
 
@@ -28,16 +28,16 @@ Contains topicwise list of solved problems.
 | 2026-11-27 | 3 |
 | 2026-11-28 | 14 |
 | 2026-11-29 | 2 |
-| 2026-11-30 | 5 |
+| 2026-11-30 | 6 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
 | Array | 84 | 54% |
-| Hash Table | 42 | 27% |
+| Hash Table | 43 | 27% |
 | String | 38 | 24% |
-| Design | 27 | 17% |
+| Design | 28 | 18% |
 | Heap (Priority Queue) | 21 | 13% |
 | Math | 21 | 13% |
 | Sorting | 19 | 12% |
@@ -65,19 +65,19 @@ Contains topicwise list of solved problems.
 | [Dancing Links](Topics/dancing-links/) | 1 |
 | [Data Stream](Topics/data-stream/) | 9 |
 | [Depth-First Search](Topics/depth-first-search/) | 9 |
-| [Design](Topics/design/) | 27 |
+| [Design](Topics/design/) | 28 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 4 |
-| [Doubly-Linked List](Topics/doubly-linked-list/) | 3 |
+| [Doubly-Linked List](Topics/doubly-linked-list/) | 4 |
 | [DP on Trees](Topics/dp-on-trees/) | 1 |
 | [Dynamic Programming](Topics/dynamic-programming/) | 16 |
 | [Enumeration](Topics/enumeration/) | 1 |
 | [Floyd's Cycle Finding Algorithm](Topics/floyds-cycle-finding-algorithm/) | 1 |
 | [Greedy](Topics/greedy/) | 7 |
 | [Hash Function](Topics/hash-function/) | 1 |
-| [Hash Table](Topics/hash-table/) | 42 |
+| [Hash Table](Topics/hash-table/) | 43 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 21 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 1 |
-| [Linked List](Topics/linked-list/) | 14 |
+| [Linked List](Topics/linked-list/) | 15 |
 | [Manacher](Topics/manacher/) | 1 |
 | [Math](Topics/math/) | 21 |
 | [Matrix](Topics/matrix/) | 8 |
