@@ -5,7 +5,7 @@
     "name": "Treap",
     "tagId": "83721"
   },
-  "updatedAt": "2026-11-28T20:51:43.753Z",
+  "updatedAt": "2026-11-30T15:18:14.963Z",
   "problems": [
     {
       "frontendId": "480",
@@ -24,6 +24,26 @@
           "path": "0480-sliding-window-median/0480-sliding-window-median.py",
           "sha": "91082d1cebc8f9952c8867f244e3fa15d372a3d9",
           "lastSyncedAt": "2026-11-28T20:51:43.753Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1825",
+      "title": "Finding MK Average",
+      "slug": "finding-mk-average",
+      "problemName": "1825-finding-mk-average",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/finding-mk-average/",
+      "folderPath": "1825-finding-mk-average/",
+      "readmePath": "1825-finding-mk-average/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "1825-finding-mk-average.py",
+          "path": "1825-finding-mk-average/1825-finding-mk-average.py",
+          "sha": "bf49375ef1d012aee810322afd12f8453e4d643f",
+          "lastSyncedAt": "2026-11-30T15:18:14.963Z"
         }
       ]
     }
