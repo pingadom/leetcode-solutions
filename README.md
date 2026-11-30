@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 151 | 37 | 92 | 22 |
+| 152 | 37 | 92 | 23 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 7 days | 16 days | 28 |
+| 8 days | 16 days | 29 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-11-15 | 3 |
 | 2026-11-16 | 13 |
 | 2026-11-17 | 8 |
 | 2026-11-18 | 18 |
@@ -29,17 +28,18 @@ Contains topicwise list of solved problems.
 | 2026-11-27 | 3 |
 | 2026-11-28 | 14 |
 | 2026-11-29 | 2 |
+| 2026-11-30 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 80 | 53% |
-| Hash Table | 38 | 25% |
+| Array | 81 | 53% |
+| Hash Table | 39 | 26% |
 | String | 38 | 25% |
-| Design | 22 | 15% |
+| Design | 23 | 15% |
 | Math | 21 | 14% |
-| Heap (Priority Queue) | 19 | 13% |
+| Heap (Priority Queue) | 20 | 13% |
 | Sorting | 19 | 13% |
 | Two Pointers | 17 | 11% |
 | Dynamic Programming | 16 | 11% |
@@ -50,7 +50,7 @@ Contains topicwise list of solved problems.
 | Topic | Problems |
 | --- | ---: |
 | [Algorithm X](Topics/algorithm-x/) | 3 |
-| [Array](Topics/array/) | 80 |
+| [Array](Topics/array/) | 81 |
 | [Backtracking](Topics/backtracking/) | 11 |
 | [Binary Search](Topics/binary-search/) | 12 |
 | [Binary Search Tree](Topics/binary-search-tree/) | 2 |
@@ -65,7 +65,7 @@ Contains topicwise list of solved problems.
 | [Dancing Links](Topics/dancing-links/) | 1 |
 | [Data Stream](Topics/data-stream/) | 8 |
 | [Depth-First Search](Topics/depth-first-search/) | 9 |
-| [Design](Topics/design/) | 22 |
+| [Design](Topics/design/) | 23 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 4 |
 | [Doubly-Linked List](Topics/doubly-linked-list/) | 3 |
 | [DP on Trees](Topics/dp-on-trees/) | 1 |
@@ -74,8 +74,8 @@ Contains topicwise list of solved problems.
 | [Floyd's Cycle Finding Algorithm](Topics/floyds-cycle-finding-algorithm/) | 1 |
 | [Greedy](Topics/greedy/) | 7 |
 | [Hash Function](Topics/hash-function/) | 1 |
-| [Hash Table](Topics/hash-table/) | 38 |
-| [Heap (Priority Queue)](Topics/heap-priority-queue/) | 19 |
+| [Hash Table](Topics/hash-table/) | 39 |
+| [Heap (Priority Queue)](Topics/heap-priority-queue/) | 20 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 1 |
 | [Linked List](Topics/linked-list/) | 14 |
 | [Manacher](Topics/manacher/) | 1 |
@@ -86,7 +86,7 @@ Contains topicwise list of solved problems.
 | [Monotonic Queue](Topics/monotonic-queue/) | 3 |
 | [Monotonic Stack](Topics/monotonic-stack/) | 8 |
 | [Number Theory](Topics/number-theory/) | 1 |
-| [Ordered Set](Topics/ordered-set/) | 6 |
+| [Ordered Set](Topics/ordered-set/) | 7 |
 | [Prefix Sum](Topics/prefix-sum/) | 7 |
 | [Queue](Topics/queue/) | 7 |
 | [Quickselect](Topics/quickselect/) | 2 |
