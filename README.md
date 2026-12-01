@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 157 | 37 | 95 | 25 |
+| 158 | 37 | 96 | 25 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 8 days | 16 days | 29 |
+| 9 days | 16 days | 30 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-11-16 | 13 |
 | 2026-11-17 | 8 |
 | 2026-11-18 | 18 |
 | 2026-11-19 | 17 |
@@ -29,16 +28,17 @@ Contains topicwise list of solved problems.
 | 2026-11-28 | 14 |
 | 2026-11-29 | 2 |
 | 2026-11-30 | 6 |
+| 2026-12-01 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 84 | 54% |
-| Hash Table | 43 | 27% |
+| Array | 84 | 53% |
+| Hash Table | 44 | 28% |
 | String | 38 | 24% |
-| Design | 28 | 18% |
-| Heap (Priority Queue) | 21 | 13% |
+| Design | 29 | 18% |
+| Heap (Priority Queue) | 22 | 14% |
 | Math | 21 | 13% |
 | Sorting | 19 | 12% |
 | Two Pointers | 17 | 11% |
@@ -65,7 +65,7 @@ Contains topicwise list of solved problems.
 | [Dancing Links](Topics/dancing-links/) | 1 |
 | [Data Stream](Topics/data-stream/) | 9 |
 | [Depth-First Search](Topics/depth-first-search/) | 9 |
-| [Design](Topics/design/) | 28 |
+| [Design](Topics/design/) | 29 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 4 |
 | [Doubly-Linked List](Topics/doubly-linked-list/) | 4 |
 | [DP on Trees](Topics/dp-on-trees/) | 1 |
@@ -74,8 +74,8 @@ Contains topicwise list of solved problems.
 | [Floyd's Cycle Finding Algorithm](Topics/floyds-cycle-finding-algorithm/) | 1 |
 | [Greedy](Topics/greedy/) | 7 |
 | [Hash Function](Topics/hash-function/) | 1 |
-| [Hash Table](Topics/hash-table/) | 43 |
-| [Heap (Priority Queue)](Topics/heap-priority-queue/) | 21 |
+| [Hash Table](Topics/hash-table/) | 44 |
+| [Heap (Priority Queue)](Topics/heap-priority-queue/) | 22 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 1 |
 | [Linked List](Topics/linked-list/) | 15 |
 | [Manacher](Topics/manacher/) | 1 |
@@ -86,7 +86,7 @@ Contains topicwise list of solved problems.
 | [Monotonic Queue](Topics/monotonic-queue/) | 3 |
 | [Monotonic Stack](Topics/monotonic-stack/) | 8 |
 | [Number Theory](Topics/number-theory/) | 1 |
-| [Ordered Set](Topics/ordered-set/) | 9 |
+| [Ordered Set](Topics/ordered-set/) | 10 |
 | [Persistent Data Structure](Topics/persistent-data-structure/) | 1 |
 | [Prefix Sum](Topics/prefix-sum/) | 7 |
 | [Queue](Topics/queue/) | 9 |
