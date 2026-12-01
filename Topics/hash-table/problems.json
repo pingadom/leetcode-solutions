@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-11-30T19:21:49.884Z",
+  "updatedAt": "2026-12-01T12:12:41.556Z",
   "problems": [
     {
       "frontendId": "1",
@@ -844,6 +844,26 @@
           "path": "3331-find-subtree-sizes-after-changes/3331-find-subtree-sizes-after-changes.py",
           "sha": "69fc063b318140cc05364f966c810e75508d03c9",
           "lastSyncedAt": "2026-11-28T20:53:53.431Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3408",
+      "title": "Design Task Manager",
+      "slug": "design-task-manager",
+      "problemName": "3408-design-task-manager",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/design-task-manager/",
+      "folderPath": "3408-design-task-manager/",
+      "readmePath": "3408-design-task-manager/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "3408-design-task-manager.py",
+          "path": "3408-design-task-manager/3408-design-task-manager.py",
+          "sha": "dcc427a87e5e7b7a315158c3ec965de5238f6149",
+          "lastSyncedAt": "2026-12-01T12:12:41.556Z"
         }
       ]
     },
