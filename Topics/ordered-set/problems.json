@@ -5,7 +5,7 @@
     "name": "Ordered Set",
     "tagId": "61070"
   },
-  "updatedAt": "2026-11-30T15:18:14.963Z",
+  "updatedAt": "2026-12-01T12:12:41.556Z",
   "problems": [
     {
       "frontendId": "1348",
@@ -164,6 +164,26 @@
           "path": "2353-design-a-food-rating-system/2353-design-a-food-rating-system.py",
           "sha": "7b18650fdf6095a5322eec7cdfb3948828ad3290",
           "lastSyncedAt": "2026-11-28T22:36:20.940Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3408",
+      "title": "Design Task Manager",
+      "slug": "design-task-manager",
+      "problemName": "3408-design-task-manager",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/design-task-manager/",
+      "folderPath": "3408-design-task-manager/",
+      "readmePath": "3408-design-task-manager/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "3408-design-task-manager.py",
+          "path": "3408-design-task-manager/3408-design-task-manager.py",
+          "sha": "dcc427a87e5e7b7a315158c3ec965de5238f6149",
+          "lastSyncedAt": "2026-12-01T12:12:41.556Z"
         }
       ]
     },
