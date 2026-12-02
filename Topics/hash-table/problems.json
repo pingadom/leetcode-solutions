@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-01T12:16:46.813Z",
+  "updatedAt": "2026-12-02T22:17:21.868Z",
   "problems": [
     {
       "frontendId": "1",
@@ -644,6 +644,26 @@
           "path": "1156-swap-for-longest-repeated-character-substring/1156-swap-for-longest-repeated-character-substring.py",
           "sha": "712b895b33337399a22110cd5c5b29baa0724a50",
           "lastSyncedAt": "2026-11-28T20:57:56.698Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1202",
+      "title": "Smallest String With Swaps",
+      "slug": "smallest-string-with-swaps",
+      "problemName": "1202-smallest-string-with-swaps",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/smallest-string-with-swaps/",
+      "folderPath": "1202-smallest-string-with-swaps/",
+      "readmePath": "1202-smallest-string-with-swaps/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "1202-smallest-string-with-swaps.py",
+          "path": "1202-smallest-string-with-swaps/1202-smallest-string-with-swaps.py",
+          "sha": "f708f9e3aa92dc3248c51f43f31b111e682777ba",
+          "lastSyncedAt": "2026-12-02T22:17:21.868Z"
         }
       ]
     },
