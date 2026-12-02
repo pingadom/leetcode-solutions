@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-11-30T16:15:45.652Z",
+  "updatedAt": "2026-12-02T22:17:21.868Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1164,6 +1164,26 @@
           "path": "1146-snapshot-array/1146-snapshot-array.py",
           "sha": "4423a7bd9a5915c51a259e2ff104e2e4a0b5de6c",
           "lastSyncedAt": "2026-11-30T16:15:45.652Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1202",
+      "title": "Smallest String With Swaps",
+      "slug": "smallest-string-with-swaps",
+      "problemName": "1202-smallest-string-with-swaps",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/smallest-string-with-swaps/",
+      "folderPath": "1202-smallest-string-with-swaps/",
+      "readmePath": "1202-smallest-string-with-swaps/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "1202-smallest-string-with-swaps.py",
+          "path": "1202-smallest-string-with-swaps/1202-smallest-string-with-swaps.py",
+          "sha": "f708f9e3aa92dc3248c51f43f31b111e682777ba",
+          "lastSyncedAt": "2026-12-02T22:17:21.868Z"
         }
       ]
     },
