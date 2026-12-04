@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 160 | 37 | 97 | 26 |
+| 161 | 38 | 97 | 26 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 11 days | 16 days | 32 |
+| 12 days | 16 days | 33 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-11-19 | 17 |
 | 2026-11-20 | 3 |
 | 2026-11-21 | 1 |
 | 2026-11-23 | 1 |
@@ -29,6 +28,7 @@ Contains topicwise list of solved problems.
 | 2026-12-01 | 1 |
 | 2026-12-02 | 1 |
 | 2026-12-03 | 1 |
+| 2026-12-04 | 1 |
 
 ## Top Tags
 
@@ -36,12 +36,12 @@ Contains topicwise list of solved problems.
 | --- | ---: | ---: |
 | Array | 85 | 53% |
 | Hash Table | 45 | 28% |
-| String | 39 | 24% |
+| String | 40 | 25% |
 | Design | 29 | 18% |
 | Heap (Priority Queue) | 22 | 14% |
 | Math | 21 | 13% |
-| Sorting | 20 | 13% |
-| Two Pointers | 17 | 11% |
+| Sorting | 20 | 12% |
+| Two Pointers | 18 | 11% |
 | Dynamic Programming | 16 | 10% |
 | Sliding Window | 16 | 10% |
 
@@ -101,14 +101,14 @@ Contains topicwise list of solved problems.
 | [Sliding Window](Topics/sliding-window/) | 16 |
 | [Sorting](Topics/sorting/) | 20 |
 | [Stack](Topics/stack/) | 15 |
-| [String](Topics/string/) | 39 |
+| [String](Topics/string/) | 40 |
 | [String Matching](Topics/string-matching/) | 1 |
 | [Topological Sort](Topics/topological-sort/) | 1 |
 | [Tournament Sort](Topics/tournament-sort/) | 1 |
 | [Treap](Topics/treap/) | 2 |
 | [Tree](Topics/tree/) | 7 |
 | [Trie](Topics/trie/) | 2 |
-| [Two Pointers](Topics/two-pointers/) | 17 |
+| [Two Pointers](Topics/two-pointers/) | 18 |
 | [Union-Find](Topics/union-find/) | 5 |
 | [Z Algorithm](Topics/z-algorithm/) | 1 |
 <!---LeetHub Summary End-->
