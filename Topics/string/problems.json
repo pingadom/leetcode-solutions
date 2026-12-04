@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-02T22:17:21.868Z",
+  "updatedAt": "2026-12-04T14:03:05.063Z",
   "problems": [
     {
       "frontendId": "3",
@@ -784,6 +784,26 @@
           "path": "3331-find-subtree-sizes-after-changes/3331-find-subtree-sizes-after-changes.py",
           "sha": "69fc063b318140cc05364f966c810e75508d03c9",
           "lastSyncedAt": "2026-11-28T20:53:53.431Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3884",
+      "title": "First Matching Character From Both Ends",
+      "slug": "first-matching-character-from-both-ends",
+      "problemName": "3884-first-matching-character-from-both-ends",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/first-matching-character-from-both-ends/",
+      "folderPath": "3884-first-matching-character-from-both-ends/",
+      "readmePath": "3884-first-matching-character-from-both-ends/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "3884-first-matching-character-from-both-ends.py",
+          "path": "3884-first-matching-character-from-both-ends/3884-first-matching-character-from-both-ends.py",
+          "sha": "fae8b21d5600b2bb5f365e0b73bbf9dc33342206",
+          "lastSyncedAt": "2026-12-04T14:03:05.063Z"
         }
       ]
     }
