@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-04T14:31:55.293Z",
+  "updatedAt": "2026-12-07T00:30:55.847Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1484,6 +1484,26 @@
           "path": "2043-simple-bank-system/2043-simple-bank-system.py",
           "sha": "90aab60137a5f7e95e008f4cfcf112a3016a902d",
           "lastSyncedAt": "2026-11-30T14:05:52.586Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2097",
+      "title": "Valid Arrangement of Pairs",
+      "slug": "valid-arrangement-of-pairs",
+      "problemName": "2097-valid-arrangement-of-pairs",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/valid-arrangement-of-pairs/",
+      "folderPath": "2097-valid-arrangement-of-pairs/",
+      "readmePath": "2097-valid-arrangement-of-pairs/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "2097-valid-arrangement-of-pairs.py",
+          "path": "2097-valid-arrangement-of-pairs/2097-valid-arrangement-of-pairs.py",
+          "sha": "3a82b887d66090fc0900c056918d0a1e34f62eb9",
+          "lastSyncedAt": "2026-12-07T00:30:55.847Z"
         }
       ]
     },
