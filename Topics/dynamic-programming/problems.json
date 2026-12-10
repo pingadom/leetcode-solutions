@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-10T20:41:29.814Z",
+  "updatedAt": "2026-12-10T20:47:04.771Z",
   "problems": [
     {
       "frontendId": "5",
@@ -183,7 +183,7 @@
           "filename": "0055-jump-game.py",
           "path": "0055-jump-game/0055-jump-game.py",
           "sha": "9a33cbcbde048b79a99687c46214990336935bea",
-          "lastSyncedAt": "2026-12-10T20:41:29.814Z"
+          "lastSyncedAt": "2026-12-10T20:47:04.771Z"
         }
       ]
     },
