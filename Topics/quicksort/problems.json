@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "quicksort",
+    "name": "Quicksort",
+    "tagId": "68362"
+  },
+  "updatedAt": "2026-12-10T22:10:27.234Z",
+  "problems": [
+    {
+      "frontendId": "56",
+      "title": "Merge Intervals",
+      "slug": "merge-intervals",
+      "problemName": "0056-merge-intervals",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/merge-intervals/",
+      "folderPath": "0056-merge-intervals/",
+      "readmePath": "0056-merge-intervals/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0056-merge-intervals.py",
+          "path": "0056-merge-intervals/0056-merge-intervals.py",
+          "sha": "98507db04998bbdbb3f9d1bee1bec1cc5419baa1",
+          "lastSyncedAt": "2026-12-10T22:10:27.234Z"
+        }
+      ]
+    }
+  ]
+}
