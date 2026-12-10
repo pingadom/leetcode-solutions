@@ -5,7 +5,7 @@
     "name": "Matrix",
     "tagId": "61053"
   },
-  "updatedAt": "2026-12-10T20:33:59.142Z",
+  "updatedAt": "2026-12-10T22:38:25.372Z",
   "problems": [
     {
       "frontendId": "36",
@@ -84,6 +84,26 @@
           "path": "0054-spiral-matrix/0054-spiral-matrix.py",
           "sha": "02a0741c7591cb455e9689b2ef14e09dd5e15724",
           "lastSyncedAt": "2026-12-10T20:33:59.142Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "59",
+      "title": "Spiral Matrix II",
+      "slug": "spiral-matrix-ii",
+      "problemName": "0059-spiral-matrix-ii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/spiral-matrix-ii/",
+      "folderPath": "0059-spiral-matrix-ii/",
+      "readmePath": "0059-spiral-matrix-ii/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0059-spiral-matrix-ii.py",
+          "path": "0059-spiral-matrix-ii/0059-spiral-matrix-ii.py",
+          "sha": "f69c44992eaae7d426e3e46a3f83954298603d51",
+          "lastSyncedAt": "2026-12-10T22:38:25.372Z"
         }
       ]
     },
