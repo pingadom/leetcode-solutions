@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 167 | 38 | 102 | 27 |
+| 168 | 39 | 102 | 27 |
 
 ## Activity
 
@@ -28,7 +28,7 @@ Contains topicwise list of solved problems.
 | 2026-12-03 | 1 |
 | 2026-12-04 | 2 |
 | 2026-12-07 | 1 |
-| 2026-12-10 | 4 |
+| 2026-12-10 | 5 |
 
 ## Top Tags
 
@@ -36,7 +36,7 @@ Contains topicwise list of solved problems.
 | --- | ---: | ---: |
 | Array | 91 | 54% |
 | Hash Table | 45 | 27% |
-| String | 40 | 24% |
+| String | 41 | 24% |
 | Design | 29 | 17% |
 | Heap (Priority Queue) | 22 | 13% |
 | Math | 21 | 13% |
@@ -105,7 +105,7 @@ Contains topicwise list of solved problems.
 | [Sliding Window](Topics/sliding-window/) | 16 |
 | [Sorting](Topics/sorting/) | 21 |
 | [Stack](Topics/stack/) | 15 |
-| [String](Topics/string/) | 40 |
+| [String](Topics/string/) | 41 |
 | [String Matching](Topics/string-matching/) | 1 |
 | [Topological Sort](Topics/topological-sort/) | 1 |
 | [Tournament Sort](Topics/tournament-sort/) | 1 |
