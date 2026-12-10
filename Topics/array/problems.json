@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-10T20:33:59.142Z",
+  "updatedAt": "2026-12-10T20:41:29.814Z",
   "problems": [
     {
       "frontendId": "1",
@@ -544,6 +544,26 @@
           "path": "0054-spiral-matrix/0054-spiral-matrix.py",
           "sha": "02a0741c7591cb455e9689b2ef14e09dd5e15724",
           "lastSyncedAt": "2026-12-10T20:33:59.142Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "55",
+      "title": "Jump Game",
+      "slug": "jump-game",
+      "problemName": "0055-jump-game",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/jump-game/",
+      "folderPath": "0055-jump-game/",
+      "readmePath": "0055-jump-game/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0055-jump-game.py",
+          "path": "0055-jump-game/0055-jump-game.py",
+          "sha": "9a33cbcbde048b79a99687c46214990336935bea",
+          "lastSyncedAt": "2026-12-10T20:41:29.814Z"
         }
       ]
     },
