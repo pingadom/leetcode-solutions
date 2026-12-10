@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-04T14:31:55.293Z",
+  "updatedAt": "2026-12-10T20:41:29.814Z",
   "problems": [
     {
       "frontendId": "5",
@@ -164,6 +164,26 @@
           "path": "0053-maximum-subarray/0053-maximum-subarray.py",
           "sha": "0987af8ea2b08a208d6b266726f8ae5081020863",
           "lastSyncedAt": "2026-12-04T14:31:55.293Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "55",
+      "title": "Jump Game",
+      "slug": "jump-game",
+      "problemName": "0055-jump-game",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/jump-game/",
+      "folderPath": "0055-jump-game/",
+      "readmePath": "0055-jump-game/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0055-jump-game.py",
+          "path": "0055-jump-game/0055-jump-game.py",
+          "sha": "9a33cbcbde048b79a99687c46214990336935bea",
+          "lastSyncedAt": "2026-12-10T20:41:29.814Z"
         }
       ]
     },
