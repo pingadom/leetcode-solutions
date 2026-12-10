@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-10T22:13:45.948Z",
+  "updatedAt": "2026-12-10T22:18:44.111Z",
   "problems": [
     {
       "frontendId": "1",
@@ -584,6 +584,26 @@
           "path": "0056-merge-intervals/0056-merge-intervals.py",
           "sha": "98507db04998bbdbb3f9d1bee1bec1cc5419baa1",
           "lastSyncedAt": "2026-12-10T22:13:45.948Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "57",
+      "title": "Insert Interval",
+      "slug": "insert-interval",
+      "problemName": "0057-insert-interval",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/insert-interval/",
+      "folderPath": "0057-insert-interval/",
+      "readmePath": "0057-insert-interval/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0057-insert-interval.py",
+          "path": "0057-insert-interval/0057-insert-interval.py",
+          "sha": "18f9b096133f051b29da96f0f6606ccf2e600f8a",
+          "lastSyncedAt": "2026-12-10T22:18:44.111Z"
         }
       ]
     },
