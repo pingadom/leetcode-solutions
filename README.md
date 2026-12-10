@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 165 | 38 | 100 | 27 |
+| 166 | 38 | 101 | 27 |
 
 ## Activity
 
@@ -28,19 +28,19 @@ Contains topicwise list of solved problems.
 | 2026-12-03 | 1 |
 | 2026-12-04 | 2 |
 | 2026-12-07 | 1 |
-| 2026-12-10 | 2 |
+| 2026-12-10 | 3 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 89 | 54% |
+| Array | 90 | 54% |
 | Hash Table | 45 | 27% |
 | String | 40 | 24% |
-| Design | 29 | 18% |
+| Design | 29 | 17% |
 | Heap (Priority Queue) | 22 | 13% |
 | Math | 21 | 13% |
-| Sorting | 20 | 12% |
+| Sorting | 21 | 13% |
 | Dynamic Programming | 18 | 11% |
 | Two Pointers | 18 | 11% |
 | Sliding Window | 16 | 10% |
@@ -50,7 +50,7 @@ Contains topicwise list of solved problems.
 | Topic | Problems |
 | --- | ---: |
 | [Algorithm X](Topics/algorithm-x/) | 3 |
-| [Array](Topics/array/) | 89 |
+| [Array](Topics/array/) | 90 |
 | [Backtracking](Topics/backtracking/) | 11 |
 | [Binary Search](Topics/binary-search/) | 14 |
 | [Binary Search Tree](Topics/binary-search-tree/) | 2 |
@@ -95,6 +95,7 @@ Contains topicwise list of solved problems.
 | [Prefix Sum](Topics/prefix-sum/) | 7 |
 | [Queue](Topics/queue/) | 9 |
 | [Quickselect](Topics/quickselect/) | 2 |
+| [Quicksort](Topics/quicksort/) | 1 |
 | [Randomized](Topics/randomized/) | 1 |
 | [Range Minimum/Maximum Query](Topics/range-minimum-maximum-query/) | 2 |
 | [Recursion](Topics/recursion/) | 8 |
@@ -102,7 +103,7 @@ Contains topicwise list of solved problems.
 | [Semi-Eulerian Graph](Topics/semi-eulerian-graph/) | 1 |
 | [Simulation](Topics/simulation/) | 6 |
 | [Sliding Window](Topics/sliding-window/) | 16 |
-| [Sorting](Topics/sorting/) | 20 |
+| [Sorting](Topics/sorting/) | 21 |
 | [Stack](Topics/stack/) | 15 |
 | [String](Topics/string/) | 40 |
 | [String Matching](Topics/string-matching/) | 1 |
