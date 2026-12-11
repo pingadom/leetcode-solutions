@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 171 | 39 | 104 | 28 |
+| 172 | 39 | 105 | 28 |
 
 ## Activity
 
@@ -28,21 +28,21 @@ Contains topicwise list of solved problems.
 | 2026-12-04 | 2 |
 | 2026-12-07 | 1 |
 | 2026-12-10 | 6 |
-| 2026-12-11 | 2 |
+| 2026-12-11 | 3 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 92 | 54% |
+| Array | 92 | 53% |
 | Hash Table | 45 | 26% |
 | String | 41 | 24% |
 | Design | 29 | 17% |
+| Math | 23 | 13% |
 | Heap (Priority Queue) | 22 | 13% |
-| Math | 22 | 13% |
 | Sorting | 21 | 12% |
+| Dynamic Programming | 19 | 11% |
 | Two Pointers | 19 | 11% |
-| Dynamic Programming | 18 | 11% |
 | Linked List | 16 | 9% |
 
 ## Topics
@@ -60,6 +60,7 @@ Contains topicwise list of solved problems.
 | [Bracket Sequences](Topics/bracket-sequences/) | 3 |
 | [Breadth-First Search](Topics/breadth-first-search/) | 7 |
 | [Bucket Sort](Topics/bucket-sort/) | 2 |
+| [Combinatorics](Topics/combinatorics/) | 1 |
 | [Concurrency](Topics/concurrency/) | 4 |
 | [Counting](Topics/counting/) | 4 |
 | [Dancing Links](Topics/dancing-links/) | 1 |
@@ -70,7 +71,7 @@ Contains topicwise list of solved problems.
 | [Divide and Conquer](Topics/divide-and-conquer/) | 5 |
 | [Doubly-Linked List](Topics/doubly-linked-list/) | 4 |
 | [DP on Trees](Topics/dp-on-trees/) | 1 |
-| [Dynamic Programming](Topics/dynamic-programming/) | 18 |
+| [Dynamic Programming](Topics/dynamic-programming/) | 19 |
 | [Enumeration](Topics/enumeration/) | 1 |
 | [Eulerian Circuit](Topics/eulerian-circuit/) | 1 |
 | [Eulerian Path](Topics/eulerian-path/) | 1 |
@@ -83,7 +84,7 @@ Contains topicwise list of solved problems.
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 1 |
 | [Linked List](Topics/linked-list/) | 16 |
 | [Manacher](Topics/manacher/) | 1 |
-| [Math](Topics/math/) | 22 |
+| [Math](Topics/math/) | 23 |
 | [Matrix](Topics/matrix/) | 10 |
 | [Memoization](Topics/memoization/) | 1 |
 | [Merge Sort](Topics/merge-sort/) | 1 |
