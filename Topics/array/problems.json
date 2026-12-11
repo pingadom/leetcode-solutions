@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-10T22:40:10.945Z",
+  "updatedAt": "2026-12-11T19:34:17.471Z",
   "problems": [
     {
       "frontendId": "1",
@@ -624,6 +624,26 @@
           "path": "0059-spiral-matrix-ii/0059-spiral-matrix-ii.py",
           "sha": "f69c44992eaae7d426e3e46a3f83954298603d51",
           "lastSyncedAt": "2026-12-10T22:40:10.945Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "63",
+      "title": "Unique Paths II",
+      "slug": "unique-paths-ii",
+      "problemName": "0063-unique-paths-ii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/unique-paths-ii/",
+      "folderPath": "0063-unique-paths-ii/",
+      "readmePath": "0063-unique-paths-ii/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0063-unique-paths-ii.py",
+          "path": "0063-unique-paths-ii/0063-unique-paths-ii.py",
+          "sha": "366dc77fb561f8210ab3e23fb69df0a63ce90db0",
+          "lastSyncedAt": "2026-12-11T19:34:17.471Z"
         }
       ]
     },
