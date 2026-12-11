@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 172 | 39 | 105 | 28 |
+| 173 | 39 | 106 | 28 |
 
 ## Activity
 
@@ -28,20 +28,20 @@ Contains topicwise list of solved problems.
 | 2026-12-04 | 2 |
 | 2026-12-07 | 1 |
 | 2026-12-10 | 6 |
-| 2026-12-11 | 3 |
+| 2026-12-11 | 4 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 92 | 53% |
+| Array | 93 | 54% |
 | Hash Table | 45 | 26% |
 | String | 41 | 24% |
 | Design | 29 | 17% |
 | Math | 23 | 13% |
 | Heap (Priority Queue) | 22 | 13% |
 | Sorting | 21 | 12% |
-| Dynamic Programming | 19 | 11% |
+| Dynamic Programming | 20 | 12% |
 | Two Pointers | 19 | 11% |
 | Linked List | 16 | 9% |
 
@@ -50,7 +50,7 @@ Contains topicwise list of solved problems.
 | Topic | Problems |
 | --- | ---: |
 | [Algorithm X](Topics/algorithm-x/) | 3 |
-| [Array](Topics/array/) | 92 |
+| [Array](Topics/array/) | 93 |
 | [Backtracking](Topics/backtracking/) | 11 |
 | [Binary Search](Topics/binary-search/) | 14 |
 | [Binary Search Tree](Topics/binary-search-tree/) | 2 |
@@ -71,7 +71,7 @@ Contains topicwise list of solved problems.
 | [Divide and Conquer](Topics/divide-and-conquer/) | 5 |
 | [Doubly-Linked List](Topics/doubly-linked-list/) | 4 |
 | [DP on Trees](Topics/dp-on-trees/) | 1 |
-| [Dynamic Programming](Topics/dynamic-programming/) | 19 |
+| [Dynamic Programming](Topics/dynamic-programming/) | 20 |
 | [Enumeration](Topics/enumeration/) | 1 |
 | [Eulerian Circuit](Topics/eulerian-circuit/) | 1 |
 | [Eulerian Path](Topics/eulerian-path/) | 1 |
@@ -85,7 +85,7 @@ Contains topicwise list of solved problems.
 | [Linked List](Topics/linked-list/) | 16 |
 | [Manacher](Topics/manacher/) | 1 |
 | [Math](Topics/math/) | 23 |
-| [Matrix](Topics/matrix/) | 10 |
+| [Matrix](Topics/matrix/) | 11 |
 | [Memoization](Topics/memoization/) | 1 |
 | [Merge Sort](Topics/merge-sort/) | 1 |
 | [Monotonic Queue](Topics/monotonic-queue/) | 3 |
