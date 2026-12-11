@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 169 | 39 | 103 | 27 |
+| 170 | 39 | 103 | 28 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 16 days | 35 |
+| 2 days | 16 days | 36 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-11-23 | 1 |
 | 2026-11-24 | 3 |
 | 2026-11-25 | 6 |
 | 2026-11-26 | 13 |
@@ -29,17 +28,18 @@ Contains topicwise list of solved problems.
 | 2026-12-04 | 2 |
 | 2026-12-07 | 1 |
 | 2026-12-10 | 6 |
+| 2026-12-11 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
 | Array | 92 | 54% |
-| Hash Table | 45 | 27% |
+| Hash Table | 45 | 26% |
 | String | 41 | 24% |
 | Design | 29 | 17% |
 | Heap (Priority Queue) | 22 | 13% |
-| Math | 21 | 12% |
+| Math | 22 | 13% |
 | Sorting | 21 | 12% |
 | Dynamic Programming | 18 | 11% |
 | Two Pointers | 18 | 11% |
@@ -83,7 +83,7 @@ Contains topicwise list of solved problems.
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 1 |
 | [Linked List](Topics/linked-list/) | 15 |
 | [Manacher](Topics/manacher/) | 1 |
-| [Math](Topics/math/) | 21 |
+| [Math](Topics/math/) | 22 |
 | [Matrix](Topics/matrix/) | 10 |
 | [Memoization](Topics/memoization/) | 1 |
 | [Merge Sort](Topics/merge-sort/) | 1 |
@@ -98,7 +98,7 @@ Contains topicwise list of solved problems.
 | [Quicksort](Topics/quicksort/) | 1 |
 | [Randomized](Topics/randomized/) | 1 |
 | [Range Minimum/Maximum Query](Topics/range-minimum-maximum-query/) | 2 |
-| [Recursion](Topics/recursion/) | 8 |
+| [Recursion](Topics/recursion/) | 9 |
 | [Segment Tree](Topics/segment-tree/) | 1 |
 | [Semi-Eulerian Graph](Topics/semi-eulerian-graph/) | 1 |
 | [Simulation](Topics/simulation/) | 7 |
