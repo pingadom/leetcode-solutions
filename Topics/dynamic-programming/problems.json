@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-11T19:43:47.460Z",
+  "updatedAt": "2026-12-16T00:53:55.678Z",
   "problems": [
     {
       "frontendId": "5",
@@ -224,6 +224,26 @@
           "path": "0063-unique-paths-ii/0063-unique-paths-ii.py",
           "sha": "366dc77fb561f8210ab3e23fb69df0a63ce90db0",
           "lastSyncedAt": "2026-12-11T19:43:47.460Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "64",
+      "title": "Minimum Path Sum",
+      "slug": "minimum-path-sum",
+      "problemName": "0064-minimum-path-sum",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-path-sum/",
+      "folderPath": "0064-minimum-path-sum/",
+      "readmePath": "0064-minimum-path-sum/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0064-minimum-path-sum.py",
+          "path": "0064-minimum-path-sum/0064-minimum-path-sum.py",
+          "sha": "27415da2e5f255918686cb83ef151177099fc26f",
+          "lastSyncedAt": "2026-12-16T00:53:55.678Z"
         }
       ]
     },
