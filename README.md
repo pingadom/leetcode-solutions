@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 175 | 39 | 107 | 29 |
+| 176 | 40 | 107 | 29 |
 
 ## Activity
 
@@ -28,17 +28,17 @@ Contains topicwise list of solved problems.
 | 2026-12-07 | 1 |
 | 2026-12-10 | 6 |
 | 2026-12-11 | 4 |
-| 2026-12-16 | 2 |
+| 2026-12-16 | 3 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 94 | 54% |
+| Array | 95 | 54% |
 | Hash Table | 45 | 26% |
 | String | 42 | 24% |
-| Design | 29 | 17% |
-| Math | 23 | 13% |
+| Design | 29 | 16% |
+| Math | 24 | 14% |
 | Heap (Priority Queue) | 22 | 13% |
 | Dynamic Programming | 21 | 12% |
 | Sorting | 21 | 12% |
@@ -50,7 +50,7 @@ Contains topicwise list of solved problems.
 | Topic | Problems |
 | --- | ---: |
 | [Algorithm X](Topics/algorithm-x/) | 3 |
-| [Array](Topics/array/) | 94 |
+| [Array](Topics/array/) | 95 |
 | [Backtracking](Topics/backtracking/) | 11 |
 | [Binary Search](Topics/binary-search/) | 14 |
 | [Binary Search Tree](Topics/binary-search-tree/) | 2 |
@@ -84,7 +84,7 @@ Contains topicwise list of solved problems.
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 1 |
 | [Linked List](Topics/linked-list/) | 16 |
 | [Manacher](Topics/manacher/) | 1 |
-| [Math](Topics/math/) | 23 |
+| [Math](Topics/math/) | 24 |
 | [Matrix](Topics/matrix/) | 12 |
 | [Memoization](Topics/memoization/) | 1 |
 | [Merge Sort](Topics/merge-sort/) | 1 |
