@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-16T01:08:35.405Z",
+  "updatedAt": "2026-12-16T01:28:53.134Z",
   "problems": [
     {
       "frontendId": "3",
@@ -404,6 +404,26 @@
           "path": "0065-valid-number/0065-valid-number.py",
           "sha": "3ed0fd31b6abe657fedbeca7bcef8da2205a98b4",
           "lastSyncedAt": "2026-12-16T01:08:35.405Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "67",
+      "title": "Add Binary",
+      "slug": "add-binary",
+      "problemName": "0067-add-binary",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/add-binary/",
+      "folderPath": "0067-add-binary/",
+      "readmePath": "0067-add-binary/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0067-add-binary.py",
+          "path": "0067-add-binary/0067-add-binary.py",
+          "sha": "a1b5dc6657b72a387dace90f2b313bb20fa3dfc6",
+          "lastSyncedAt": "2026-12-16T01:28:53.134Z"
         }
       ]
     },
