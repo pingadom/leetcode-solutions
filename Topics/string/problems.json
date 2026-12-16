@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-10T22:24:53.980Z",
+  "updatedAt": "2026-12-16T01:08:35.405Z",
   "problems": [
     {
       "frontendId": "3",
@@ -384,6 +384,26 @@
           "path": "0058-length-of-last-word/0058-length-of-last-word.py",
           "sha": "de4a16d71ae77f88807c6e338293131963f6dec5",
           "lastSyncedAt": "2026-12-10T22:24:53.980Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "65",
+      "title": "Valid Number",
+      "slug": "valid-number",
+      "problemName": "0065-valid-number",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/valid-number/",
+      "folderPath": "0065-valid-number/",
+      "readmePath": "0065-valid-number/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0065-valid-number.py",
+          "path": "0065-valid-number/0065-valid-number.py",
+          "sha": "3ed0fd31b6abe657fedbeca7bcef8da2205a98b4",
+          "lastSyncedAt": "2026-12-16T01:08:35.405Z"
         }
       ]
     },
