@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 176 | 40 | 107 | 29 |
+| 177 | 40 | 108 | 29 |
 
 ## Activity
 
@@ -28,18 +28,18 @@ Contains topicwise list of solved problems.
 | 2026-12-07 | 1 |
 | 2026-12-10 | 6 |
 | 2026-12-11 | 4 |
-| 2026-12-16 | 3 |
+| 2026-12-16 | 4 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
 | Array | 95 | 54% |
-| Hash Table | 45 | 26% |
-| String | 42 | 24% |
+| Hash Table | 45 | 25% |
+| String | 43 | 24% |
 | Design | 29 | 16% |
-| Math | 24 | 14% |
-| Heap (Priority Queue) | 22 | 13% |
+| Math | 25 | 14% |
+| Heap (Priority Queue) | 22 | 12% |
 | Dynamic Programming | 21 | 12% |
 | Sorting | 21 | 12% |
 | Two Pointers | 19 | 11% |
@@ -55,7 +55,7 @@ Contains topicwise list of solved problems.
 | [Binary Search](Topics/binary-search/) | 14 |
 | [Binary Search Tree](Topics/binary-search-tree/) | 2 |
 | [Binary Tree](Topics/binary-tree/) | 6 |
-| [Bit Manipulation](Topics/bit-manipulation/) | 2 |
+| [Bit Manipulation](Topics/bit-manipulation/) | 3 |
 | [Boyer–Moore String-Search Algorithm](Topics/boyer-moore-string-search-algorithm/) | 1 |
 | [Bracket Sequences](Topics/bracket-sequences/) | 3 |
 | [Breadth-First Search](Topics/breadth-first-search/) | 7 |
@@ -84,7 +84,7 @@ Contains topicwise list of solved problems.
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 1 |
 | [Linked List](Topics/linked-list/) | 16 |
 | [Manacher](Topics/manacher/) | 1 |
-| [Math](Topics/math/) | 24 |
+| [Math](Topics/math/) | 25 |
 | [Matrix](Topics/matrix/) | 12 |
 | [Memoization](Topics/memoization/) | 1 |
 | [Merge Sort](Topics/merge-sort/) | 1 |
@@ -102,11 +102,11 @@ Contains topicwise list of solved problems.
 | [Recursion](Topics/recursion/) | 9 |
 | [Segment Tree](Topics/segment-tree/) | 1 |
 | [Semi-Eulerian Graph](Topics/semi-eulerian-graph/) | 1 |
-| [Simulation](Topics/simulation/) | 7 |
+| [Simulation](Topics/simulation/) | 8 |
 | [Sliding Window](Topics/sliding-window/) | 16 |
 | [Sorting](Topics/sorting/) | 21 |
 | [Stack](Topics/stack/) | 15 |
-| [String](Topics/string/) | 42 |
+| [String](Topics/string/) | 43 |
 | [String Matching](Topics/string-matching/) | 1 |
 | [Topological Sort](Topics/topological-sort/) | 1 |
 | [Tournament Sort](Topics/tournament-sort/) | 1 |
