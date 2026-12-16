@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-16T00:53:55.678Z",
+  "updatedAt": "2026-12-16T01:01:50.998Z",
   "problems": [
     {
       "frontendId": "5",
@@ -243,7 +243,7 @@
           "filename": "0064-minimum-path-sum.py",
           "path": "0064-minimum-path-sum/0064-minimum-path-sum.py",
           "sha": "27415da2e5f255918686cb83ef151177099fc26f",
-          "lastSyncedAt": "2026-12-16T00:53:55.678Z"
+          "lastSyncedAt": "2026-12-16T01:01:50.998Z"
         }
       ]
     },
