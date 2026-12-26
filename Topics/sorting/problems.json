@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-10T22:13:45.948Z",
+  "updatedAt": "2026-12-26T13:04:01.228Z",
   "problems": [
     {
       "frontendId": "15",
@@ -424,6 +424,26 @@
           "path": "3041-maximize-consecutive-elements-in-an-array-after-modification/3041-maximize-consecutive-elements-in-an-array-after-modification.py",
           "sha": "1746c55ec5806335b28d7a019a0cea27681f1571",
           "lastSyncedAt": "2026-11-28T20:54:01.877Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3842",
+      "title": "Toggle Light Bulbs",
+      "slug": "toggle-light-bulbs",
+      "problemName": "3842-toggle-light-bulbs",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/toggle-light-bulbs/",
+      "folderPath": "3842-toggle-light-bulbs/",
+      "readmePath": "3842-toggle-light-bulbs/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "3842-toggle-light-bulbs.py",
+          "path": "3842-toggle-light-bulbs/3842-toggle-light-bulbs.py",
+          "sha": "4a71f40bfa9149d95af2ef627555d8a0f83292a7",
+          "lastSyncedAt": "2026-12-26T13:04:01.228Z"
         }
       ]
     }
