@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-02T22:17:21.868Z",
+  "updatedAt": "2026-12-26T13:04:01.228Z",
   "problems": [
     {
       "frontendId": "1",
@@ -904,6 +904,26 @@
           "path": "3508-implement-router/3508-implement-router.py",
           "sha": "e9cb32e18c4feeba09de649c51983376bc6c2f5e",
           "lastSyncedAt": "2026-11-30T14:29:55.213Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3842",
+      "title": "Toggle Light Bulbs",
+      "slug": "toggle-light-bulbs",
+      "problemName": "3842-toggle-light-bulbs",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/toggle-light-bulbs/",
+      "folderPath": "3842-toggle-light-bulbs/",
+      "readmePath": "3842-toggle-light-bulbs/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "3842-toggle-light-bulbs.py",
+          "path": "3842-toggle-light-bulbs/3842-toggle-light-bulbs.py",
+          "sha": "4a71f40bfa9149d95af2ef627555d8a0f83292a7",
+          "lastSyncedAt": "2026-12-26T13:04:01.228Z"
         }
       ]
     }
